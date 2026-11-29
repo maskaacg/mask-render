@@ -38,6 +38,20 @@ Horas de publicación (Madrid): vídeo largo 17:00 · cortos y avances 18:00.
 | Sáb 28 | Profundidad 600 #2 «El mamparo» (E60LargoSalas, 16:09) + avance «La esclusa que nadie debía abrir» | E60ES-S001-E02 / E60ES-S001-E02-AVANCE | Entregados v1 (n.º 34 y 33), pendientes de APROBAR |
 | Dom 29 | Acertijo «El ascensor de las tres plantas» | E60ES-AC-20261129 | Entregado v1 (n.º 30), pendiente de APROBAR |
 
+## Semana del 30/11/2026
+
+(Filas ya presentes en `mg.calendario` desde el 28/11; añadidas aquí por el productor el 29/11.)
+
+| Publicación | Tipo | video_id | Estado |
+|---|---|---|---|
+| Lun 30 | Escape Room #5 «La mina del silencio» (E60LargoSalas, 8:37) + avance «¿Qué número abre la taquilla?» | E60ES-ER-005 / E60ES-ER-005-AVANCE | Entregado v1 (dom 29, n.º 37 y 36), pendiente de APROBAR. Fuera del plazo de 48 h |
+| Mar 1 | Acertijo | E60ES-AC-20261201 | Pendiente |
+| Mié 2 | Escape Room #6 + avance 9:16 | E60ES-ER-006 / E60ES-ER-006-AVANCE | Pendiente |
+| Jue 3 | Acertijo | E60ES-AC-20261203 | Pendiente |
+| Vie 4 | Acertijo | E60ES-AC-20261204 | Pendiente |
+| Sáb 5 | Profundidad 600 #3 + avance (solo si el cap. 2 ya salió) | E60ES-S001-E03 / E60ES-S001-E03-AVANCE | Pendiente |
+| Dom 6 | Acertijo | E60ES-AC-20261206 | Pendiente |
+
 Cada vídeo del calendario debe estar también en Neon (`mg.calendario`: video_id, publica_en, tipo,
 notas): el bucle autónomo lo usa para detectar retrasos. Al añadir una semana, insertar sus filas.
 
