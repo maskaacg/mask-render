@@ -1,0 +1,745 @@
+{
+ "id": "E60-ER-005",
+ "marca": "ENIGMA_60",
+ "idioma": "es",
+ "formato": "escape_room_16x9",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 24,
+ "tipo_largo": "escape",
+ "etiqueta": "ESCAPE ROOM #5",
+ "temporada": "escape",
+ "capitulo": 5,
+ "titulo": "La mina del silencio",
+ "siguiente": "¿Te atreves con la siguiente sala?",
+ "anterior": "El castillo sin amanecer",
+ "pensar_s": 20,
+ "motor_voz": "chatterbox",
+ "apertura_s": 1.6,
+ "titulo_s": 4.0,
+ "transicion_s": 3.5,
+ "pantalla_final_s": 20,
+ "aviso_ia": "Contenido creado con ayuda de IA",
+ "suscribir_en": "e09",
+ "puzles": [
+  {
+   "id": "P1",
+   "titulo": "Las lámparas del capataz",
+   "respuesta": "22",
+   "familia": "codificacion_binaria"
+  },
+  {
+   "id": "P2",
+   "titulo": "El entibado",
+   "respuesta": "12",
+   "familia": "conteo_triangulos"
+  },
+  {
+   "id": "P3",
+   "titulo": "El puente de la grieta",
+   "respuesta": "Bruno y Tomás cruzan juntos (17 min)",
+   "familia": "cruce_puente_linterna"
+  },
+  {
+   "id": "P4",
+   "titulo": "Los minerales a oscuras",
+   "respuesta": "11",
+   "familia": "principio_palomar"
+  }
+ ],
+ "escenas": {
+  "gancho": "p1",
+  "final": "p4"
+ },
+ "salas": {
+  "p1": {
+   "titulo": "La caseta del capataz",
+   "tipo": "lamparas",
+   "puzle": {
+    "encendidas": [
+     1,
+     0,
+     1,
+     1,
+     0
+    ],
+    "respuesta": 22
+   },
+   "alias": {
+    "sol": "c05",
+    "abre": "c07"
+   },
+   "camara": {
+    "alto": 1.3,
+    "dist": 2.3,
+    "mira": 1.0,
+    "fov": 50,
+    "x": -0.45
+   },
+   "pizarra": {
+    "desde": "c02",
+    "filas": [
+     {
+      "etiqueta": "REGLA",
+      "texto": "la de la derecha vale 1"
+     },
+     {
+      "texto": "cada una vale el doble que la de su derecha"
+     },
+     {
+      "etiqueta": "ENCENDIDAS",
+      "texto": "1.ª · 3.ª · 4.ª, desde la izquierda",
+      "color": "#ffe2b0"
+     }
+    ],
+    "pregunta": "¿Qué número abre la taquilla?"
+   },
+   "sala": {
+    "id": "mina-caseta",
+    "nombre": "La caseta del capataz",
+    "ancho": 5.2,
+    "fondo": 5.6,
+    "alto": 3.0,
+    "pared": {
+     "patron": "piedra",
+     "color": "#5a4a3c",
+     "color2": "#241c16"
+    },
+    "suelo": {
+     "patron": "tablones",
+     "color": "#4a3624",
+     "color2": "#20160e"
+    },
+    "techo": "#100c0a",
+    "luz": {
+     "tipo": "lampara",
+     "color": "#ffd8a8",
+     "intensidad": 1.3
+    },
+    "niebla": "#08070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "estanteria",
+      "pared": "O",
+      "x": -0.4,
+      "color": "#3a2414"
+     },
+     {
+      "tipo": "caja",
+      "x": -1.9,
+      "z": 1.8,
+      "escala": 0.6,
+      "color": "#4a3020"
+     },
+     {
+      "tipo": "mapa",
+      "pared": "E",
+      "x": 0.2
+     }
+    ]
+   }
+  },
+  "p2": {
+   "titulo": "La galería norte",
+   "tipo": "entibado",
+   "puzle": {
+    "respuesta": 12
+   },
+   "alias": {
+    "sol": "e05",
+    "grandes": "e06",
+    "peques": "e07"
+   },
+   "camara": {
+    "alto": 0.85,
+    "dist": 2.0,
+    "mira": 0.7,
+    "fov": 50,
+    "x": -0.05
+   },
+   "pizarra": {
+    "desde": "e03",
+    "filas": [
+     {
+      "etiqueta": "VIGAS DEL VÉRTICE",
+      "texto": "4 hasta la base"
+     },
+     {
+      "etiqueta": "TRAVESAÑO",
+      "texto": "1, a media altura"
+     },
+     {
+      "texto": "Cuenta todos los triángulos",
+      "color": "#3fd0c0"
+     }
+    ],
+    "pregunta": "¿Cuántos triángulos?"
+   },
+   "sala": {
+    "id": "mina-galeria",
+    "nombre": "La galería norte",
+    "ancho": 5.2,
+    "fondo": 5.6,
+    "alto": 3.0,
+    "pared": {
+     "patron": "piedra",
+     "color": "#5a4a3c",
+     "color2": "#241c16"
+    },
+    "suelo": {
+     "patron": "rejilla",
+     "color": "#3a3028",
+     "color2": "#16120e"
+    },
+    "techo": "#100c0a",
+    "luz": {
+     "tipo": "lampara",
+     "color": "#ffd8a8",
+     "intensidad": 1.25
+    },
+    "niebla": "#08070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "tuberia",
+      "pared": "E",
+      "x": 0.0
+     },
+     {
+      "tipo": "barril",
+      "pared": "O",
+      "x": 1.2,
+      "escala": 0.6,
+      "color": "#3a2818"
+     }
+    ]
+   }
+  },
+  "p3": {
+   "titulo": "La grieta",
+   "tipo": "puente",
+   "puzle": {},
+   "alias": {
+    "sol": "f05",
+    "ayuda": "f02",
+    "v1": "f06",
+    "v2": "f07",
+    "v3": "f08",
+    "v4": "f09",
+    "v5": "f10"
+   },
+   "camara": {
+    "alto": 0.9,
+    "dist": 2.3,
+    "mira": 0.8,
+    "fov": 52,
+    "x": 0
+   },
+   "pizarra": {
+    "desde": "f02",
+    "filas": [
+     {
+      "etiqueta": "TABLA",
+      "texto": "máx. 2 · al paso del más lento"
+     },
+     {
+      "etiqueta": "FAROL",
+      "texto": "17 min · siempre con quien cruza"
+     },
+     {
+      "texto": "Tú 1 · Rosa 2 · Bruno 5 · Tomás 10",
+      "color": "#ffe2b0"
+     }
+    ],
+    "pregunta": "¿Cómo cruzáis en 17 minutos?"
+   },
+   "sala": {
+    "id": "mina-grieta",
+    "nombre": "La grieta",
+    "ancho": 5.2,
+    "fondo": 5.6,
+    "alto": 3.0,
+    "pared": {
+     "patron": "piedra",
+     "color": "#5a4a3c",
+     "color2": "#241c16"
+    },
+    "suelo": {
+     "patron": "losas",
+     "color": "#3a3430",
+     "color2": "#141210"
+    },
+    "techo": "#100c0a",
+    "luz": {
+     "tipo": "lampara",
+     "color": "#ffd8a8",
+     "intensidad": 1.2
+    },
+    "niebla": "#08070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "caja",
+      "x": -2.0,
+      "z": 1.6,
+      "escala": 0.5,
+      "color": "#4a3020"
+     }
+    ]
+   }
+  },
+  "p4": {
+   "titulo": "La jaula del montacargas",
+   "tipo": "minerales",
+   "puzle": {
+    "cantidades": {
+     "cuarzo": 5,
+     "malaquita": 4,
+     "pirita": 3
+    }
+   },
+   "alias": {
+    "sol": "m05",
+    "ayuda": "m01b",
+    "oscuro": "m02",
+    "saca": "m06",
+    "ultima": "m07"
+   },
+   "camara": {
+    "alto": 1.25,
+    "dist": 2.2,
+    "mira": 0.95,
+    "fov": 50,
+    "x": -0.3
+   },
+   "pizarra": {
+    "desde": "m03",
+    "filas": [
+     {
+      "etiqueta": "SACO",
+      "texto": "5 cuarzo · 4 malaquita · 3 pirita"
+     },
+     {
+      "etiqueta": "A OSCURAS",
+      "texto": "todas parecen iguales"
+     },
+     {
+      "etiqueta": "NECESITAS",
+      "texto": "2 piritas, seguro",
+      "color": "#ffe2b0"
+     }
+    ],
+    "pregunta": "¿Cuántas, como mínimo?"
+   },
+   "sala": {
+    "id": "mina-jaula",
+    "nombre": "La jaula del montacargas",
+    "ancho": 5.2,
+    "fondo": 5.6,
+    "alto": 3.0,
+    "pared": {
+     "patron": "piedra",
+     "color": "#4e4238",
+     "color2": "#1e1812"
+    },
+    "suelo": {
+     "patron": "rejilla",
+     "color": "#4a4440",
+     "color2": "#1a1816"
+    },
+    "techo": "#100c0a",
+    "luz": {
+     "tipo": "lampara",
+     "color": "#ffd8a8",
+     "intensidad": 1.3
+    },
+    "niebla": "#08070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "tuberia",
+      "pared": "O",
+      "x": 0.6
+     },
+     {
+      "tipo": "caja",
+      "x": 2.0,
+      "z": 1.7,
+      "escala": 0.6,
+      "color": "#4a3020"
+     }
+    ]
+   }
+  }
+ },
+ "cuentas": {
+  "p1": [
+   {
+    "linea": "c06",
+    "texto": "Valores: 16 · 8 · 4 · 2 · 1"
+   },
+   {
+    "linea": "c06",
+    "texto": "16 + 4 + 2 = 22 ✓",
+    "ok": true
+   }
+  ],
+  "p2": [
+   {
+    "linea": "e06",
+    "texto": "Hasta la base: 4 puntos → 6 parejas → 6"
+   },
+   {
+    "linea": "e07",
+    "texto": "Hasta el travesaño: otros 6 → 6 + 6 = 12 ✓",
+    "ok": true
+   },
+   {
+    "linea": "e07b",
+    "texto": "Abajo: 4 lados, no son triángulos ✗",
+    "ok": false
+   }
+  ],
+  "p3": [
+   {
+    "linea": "f06",
+    "texto": "Rosa + Tú → 2 min"
+   },
+   {
+    "linea": "f07",
+    "texto": "Tú vuelves ← 3"
+   },
+   {
+    "linea": "f08",
+    "texto": "Bruno + Tomás → 13"
+   },
+   {
+    "linea": "f09",
+    "texto": "Rosa vuelve ← 15"
+   },
+   {
+    "linea": "f10",
+    "texto": "Rosa + Tú → 17 ✓",
+    "ok": true
+   }
+  ],
+  "p4": [
+   {
+    "linea": "m06",
+    "texto": "Peor suerte: 5 cuarzo + 4 malaquita = 9, sin pirita"
+   },
+   {
+    "linea": "m06",
+    "texto": "10.ª: la 1.ª pirita"
+   },
+   {
+    "linea": "m07",
+    "texto": "11.ª: la 2.ª pirita, seguro ✓",
+    "ok": true
+   }
+  ]
+ },
+ "lineas": [
+  {
+   "id": "g01",
+   "bloque": "gancho",
+   "fase": "narra",
+   "texto": "La jaula del montacargas te deja en el fondo del pozo, a trescientos metros bajo tierra. Arriba, el cable se suelta con un chasquido y cae a tus pies."
+  },
+  {
+   "id": "g02",
+   "bloque": "gancho",
+   "fase": "narra",
+   "texto": "Mina de San Elías, cerrada desde el derrumbe de mil novecientos cincuenta y ocho. Tu farol tiene aceite para una hora. Cuatro puertas te separan de la superficie."
+  },
+  {
+   "id": "g03",
+   "bloque": "gancho",
+   "fase": "narra",
+   "texto": "Aquí abajo no se oye nada: ni agua, ni viento, ni máquinas. Por eso la llaman la mina del silencio. Cuatro cerraduras. ¿Cuántas abres tú sin mirar la solución?"
+  },
+  {
+   "id": "c01",
+   "bloque": "p1",
+   "fase": "narra",
+   "texto": "La caseta del capataz. En la pared, una tabla de madera con cinco lámparas en fila. Tres siguen encendidas, después de setenta años sin que nadie baje aquí."
+  },
+  {
+   "id": "c01b",
+   "bloque": "p1",
+   "fase": "narra",
+   "texto": "Al lado, la taquilla del capataz, cerrada con una rueda que va del uno al treinta y uno. Dentro tiene que estar la llave de la galería."
+  },
+  {
+   "id": "c02",
+   "bloque": "p1",
+   "fase": "pista",
+   "texto": "En la tabla, escrito a lápiz: la lámpara de la derecha vale uno, y cada lámpara vale el doble que la que tiene a su derecha. Las encendidas dan el número."
+  },
+  {
+   "id": "c03",
+   "bloque": "p1",
+   "fase": "pista",
+   "texto": "Contando desde la izquierda, están encendidas la primera, la tercera y la cuarta. La segunda y la quinta están apagadas."
+  },
+  {
+   "id": "c04",
+   "bloque": "p1",
+   "fase": "pregunta",
+   "texto": "¿Qué número abre la taquilla? Escríbelo en los comentarios. Veinte segundos."
+  },
+  {
+   "id": "c05",
+   "bloque": "p1",
+   "fase": "solucion",
+   "texto": "Veintidós."
+  },
+  {
+   "id": "c06",
+   "bloque": "p1",
+   "fase": "solucion",
+   "texto": "De derecha a izquierda, las lámparas valen uno, dos, cuatro, ocho y dieciséis. Encendidas están la de dieciséis, la de cuatro y la de dos. Dieciséis más cuatro más dos: veintidós."
+  },
+  {
+   "id": "c07",
+   "bloque": "p1",
+   "fase": "accion",
+   "texto": "La rueda se detiene en el veintidós y la taquilla se abre con un chirrido. Dentro, una llave de hierro con una etiqueta: galería norte."
+  },
+  {
+   "id": "e01",
+   "bloque": "p2",
+   "fase": "narra",
+   "texto": "La galería norte. El techo cruje sobre tu cabeza. Lo sujeta un entibado: un marco de vigas en forma de triángulo, con dos postes por dentro y un travesaño de lado a lado."
+  },
+  {
+   "id": "e01b",
+   "bloque": "p2",
+   "fase": "narra",
+   "texto": "Junto al marco hay una puerta de madera con una placa de latón y una rueda numerada. Alguien rascó en la placa una sola palabra: triángulos."
+  },
+  {
+   "id": "e02",
+   "bloque": "p2",
+   "fase": "pista",
+   "texto": "La nota del entibador: esta puerta se abre con el número de triángulos que sostienen el techo. Cuenta bien, porque el que cuenta mal se queda dentro."
+  },
+  {
+   "id": "e03",
+   "bloque": "p2",
+   "fase": "pista",
+   "texto": "Mira el marco: del vértice de arriba bajan cuatro vigas hasta la base, las dos de los lados y los dos postes. Y un travesaño horizontal las corta a media altura."
+  },
+  {
+   "id": "e04",
+   "bloque": "p2",
+   "fase": "pregunta",
+   "texto": "¿Cuántos triángulos hay en el entibado? Veinte segundos."
+  },
+  {
+   "id": "e05",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "Doce."
+  },
+  {
+   "id": "e06",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "Primero, los que llegan hasta la base: el vértice y dos de los cuatro puntos de abajo. Con cuatro puntos se forman seis parejas: seis triángulos."
+  },
+  {
+   "id": "e07",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "Y el travesaño hace lo mismo a media altura: otros seis triángulos, más pequeños, entre el vértice y el travesaño. Seis y seis: doce."
+  },
+  {
+   "id": "e07b",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "Las piezas de abajo, entre el travesaño y la base, no cuentan: tienen cuatro lados."
+  },
+  {
+   "id": "e08",
+   "bloque": "p2",
+   "fase": "accion",
+   "texto": "La rueda llega al doce, el cerrojo cede y el entibado aguanta un poco más. Detrás de la puerta se oyen voces."
+  },
+  {
+   "id": "e09",
+   "bloque": "p2",
+   "fase": "narra",
+   "texto": "Si has llegado hasta aquí sin mirar ninguna solución, suscríbete: cada semana se abre una sala nueva."
+  },
+  {
+   "id": "f01",
+   "bloque": "p3",
+   "fase": "narra",
+   "texto": "Las voces son de tres mineros atrapados: Rosa, la aprendiz; Bruno, el capataz, con un tobillo torcido; y el viejo Tomás. Entre vosotros y la jaula de salida, una grieta."
+  },
+  {
+   "id": "f01b",
+   "bloque": "p3",
+   "fase": "narra",
+   "texto": "Sobre la grieta hay una sola tabla. Miras tu farol: le quedan diecisiete minutos de aceite. Sin luz, nadie pone un pie en esa tabla."
+  },
+  {
+   "id": "f02",
+   "bloque": "p3",
+   "fase": "pista",
+   "texto": "La tabla aguanta a dos personas como máximo. Quien cruza, lo hace al paso del más lento. Y el farol tiene que ir siempre con quien cruza, así que alguien tiene que traerlo de vuelta."
+  },
+  {
+   "id": "f03",
+   "bloque": "p3",
+   "fase": "pista",
+   "texto": "Tú cruzas en un minuto. Rosa, en dos. Bruno, en cinco. Y Tomás, en diez."
+  },
+  {
+   "id": "f03b",
+   "bloque": "p3",
+   "fase": "pista",
+   "texto": "Una advertencia: si acompañas tú a cada uno, tardáis diecinueve minutos, y el farol se apaga en mitad de la tabla."
+  },
+  {
+   "id": "f04",
+   "bloque": "p3",
+   "fase": "pregunta",
+   "texto": "¿Cómo cruzáis los cuatro en diecisiete minutos? Veinte segundos."
+  },
+  {
+   "id": "f05",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "El truco: Bruno y Tomás, los dos más lentos, cruzan juntos."
+  },
+  {
+   "id": "f06",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Primero cruzáis Rosa y tú: dos minutos."
+  },
+  {
+   "id": "f07",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Vuelves tú con el farol: tres."
+  },
+  {
+   "id": "f08",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Ahora cruzan juntos Bruno y Tomás: diez minutos más, trece."
+  },
+  {
+   "id": "f09",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Rosa, que ya estaba al otro lado, vuelve con el farol: quince."
+  },
+  {
+   "id": "f10",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Y Rosa y tú cruzáis por última vez: diecisiete. Justo."
+  },
+  {
+   "id": "f11",
+   "bloque": "p3",
+   "fase": "accion",
+   "texto": "Pisas la roca y el farol se apaga. Los cuatro estáis al otro lado, a oscuras, junto a la jaula del montacargas."
+  },
+  {
+   "id": "m01",
+   "bloque": "p4",
+   "fase": "narra",
+   "texto": "La jaula funciona con un contrapeso, y Bruno lo conoce bien: la bandeja del contrapeso solo arranca si entre las piedras que echas hay, por lo menos, dos de pirita."
+  },
+  {
+   "id": "m01b",
+   "bloque": "p4",
+   "fase": "narra",
+   "texto": "Junto a la jaula hay un saco de muestras. Rosa lo llenó con sus propias manos: cinco piedras de cuarzo, cuatro de malaquita y tres de pirita."
+  },
+  {
+   "id": "m02",
+   "bloque": "p4",
+   "fase": "pista",
+   "texto": "Pero sin luz todas las piedras parecen iguales. Y Bruno avisa: si la bandeja no tiene dos piritas, se bloquea. No hay segundo intento."
+  },
+  {
+   "id": "m03",
+   "bloque": "p4",
+   "fase": "pista",
+   "texto": "Cuantas menos piedras, antes sube la jaula. Así que la pregunta es cuántas hay que echar, como mínimo, para estar seguro con la peor suerte posible."
+  },
+  {
+   "id": "m04",
+   "bloque": "p4",
+   "fase": "pregunta",
+   "texto": "¿Cuántas piedras echas para tener seguro dos piritas? Veinte segundos."
+  },
+  {
+   "id": "m05",
+   "bloque": "p4",
+   "fase": "solucion",
+   "texto": "Once."
+  },
+  {
+   "id": "m06",
+   "bloque": "p4",
+   "fase": "solucion",
+   "texto": "Piensa en la peor suerte: sacas las cinco de cuarzo y las cuatro de malaquita. Nueve piedras, y ninguna pirita. La décima ya es pirita, pero solo una."
+  },
+  {
+   "id": "m07",
+   "bloque": "p4",
+   "fase": "solucion",
+   "texto": "La undécima tiene que ser la segunda pirita, porque en el saco no queda otra cosa. Con once, seguro. Con diez, no."
+  },
+  {
+   "id": "m08",
+   "bloque": "p4",
+   "fase": "accion",
+   "texto": "Echas las once. El contrapeso baja, el motor tose dos veces y la jaula empieza a subir."
+  },
+  {
+   "id": "z01",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "La jaula sube despacio. Trescientos metros. Rosa cuenta los niveles en voz alta, Tomás tararea una canción de la mina y Bruno no suelta el cable."
+  },
+  {
+   "id": "z01b",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "Arriba, la luz de la mañana entra por la boca del pozo. Por primera vez desde que bajaste, oyes algo: pájaros."
+  },
+  {
+   "id": "z02",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "Veintidós. Doce triángulos. Bruno y Tomás, juntos. Y once piedras. ¿Cuántas puertas abriste sin mirar? Cuéntalo en los comentarios."
+  },
+  {
+   "id": "z03",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "En el bolsillo del capataz, Bruno encuentra una ficha de latón con un número grabado: seis. El miércoles se abre la sala siguiente. Activa la campanita para entrar el primero."
+  }
+ ],
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "version": "v1",
+ "auditoria": "Puzles verificados por código: tools/verificar_er005.py → TODO OK (29/11). Familias nuevas comprobadas con tools/verificar_puzles_unicos.py.",
+ "nota": "Comentarios leídos el 29/11 (mg.comentarios_para_claude): 3 saludos en el avance del cap. 1, sin peticiones ni quejas que apliquen. Analítica 7 días: crecen alcance e impresiones en TikTok y Facebook; YouTube sin analítica por API.",
+ "historial": [
+  {
+   "version": "v1",
+   "fecha": "2026-11-29",
+   "cambios": "Producción nueva (Claude, productor automático) con E60LargoSalas: 4 salas 3D propias de la mina y 4 mecanismos nuevos (src/salas/PuzlesMina3D.tsx)."
+  }
+ ],
+ "video_id": "E60ES-ER-005"
+}
