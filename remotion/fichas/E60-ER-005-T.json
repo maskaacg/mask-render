@@ -128,7 +128,7 @@
  "fin_solucion": "l09",
  "estado": "BORRADOR_PENDIENTE_APROBACION",
  "aviso_ia": "Contenido creado con ayuda de IA",
- "auditoria": "Puzle P1 de E60ES-ER-005, verificado por código en tools/verificar_er005.py → TODO OK (29/11).",
+ "auditoria": "Puzle P1 de E60ES-ER-005, verificado por código en tools/verificar_er005.py → TODO OK (29/11). QA técnica PASS (run 46247617989): 88,8 s, −14,5 LUFS, pico −1,4 dBFS. QA visual 29/11: hoja de contactos y fotogramas del enunciado, cuenta atrás, solución y CTA revisados; sin textos superpuestos, paneles opacos, lámparas encendidas/apagadas y valores coherentes con la voz. Portada JPG sacada del máster a 1,0 s (sha256 del máster comprobado).",
  "motor_voz": "chatterbox",
  "version": "v1",
  "historial": [

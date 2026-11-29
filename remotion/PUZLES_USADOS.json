@@ -176,6 +176,26 @@
    "video_id": "E60ES-S001-E02",
    "puzle": "P5 La esclusa de las dos mareas",
    "familia": "secuencia_estados"
+  },
+  {
+   "video_id": "E60ES-ER-005",
+   "puzle": "P1 Las lámparas del capataz",
+   "familia": "codificacion_binaria"
+  },
+  {
+   "video_id": "E60ES-ER-005",
+   "puzle": "P2 El entibado",
+   "familia": "conteo_triangulos"
+  },
+  {
+   "video_id": "E60ES-ER-005",
+   "puzle": "P3 El puente de la grieta",
+   "familia": "cruce_puente_linterna"
+  },
+  {
+   "video_id": "E60ES-ER-005",
+   "puzle": "P4 Los minerales a oscuras",
+   "familia": "principio_palomar"
   }
  ],
  "pendientes_de_sustituir": [],
@@ -269,6 +289,12 @@
    "sala": "abisal-cap2",
    "firma": "submarino",
    "nota": "y su avance (abisal-esclusa)"
+  },
+  {
+   "video_id": "E60ES-ER-005",
+   "sala": "mina-del-silencio",
+   "firma": "mina",
+   "nota": "4 salas (caseta piedra|tablones|lampara, galería piedra|rejilla|lampara, grieta piedra|losas|lampara, jaula piedra|rejilla|lampara); y su avance (caseta)"
   }
  ]
 }
