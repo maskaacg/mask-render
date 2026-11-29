@@ -6,7 +6,7 @@
  "encargo_master": "E60ES-ER-005-v1-20261129-102850",
  "run_id": 46247604896,
  "zona": "Europe/Madrid",
- "sha256": "PENDIENTE",
+ "sha256": "bc2a4e163e2afa05cb5d13e18288fd247fc595f53dbca70ba9743e86662ad9ab",
  "historial": [
   {
    "version": "v1",
@@ -14,7 +14,7 @@
    "corrector": "Claude"
   }
  ],
- "estado_aprobacion": "v1 en render (29/11)",
+ "estado_aprobacion": "v1 entregada (29/11), pendiente de APROBAR",
  "ficha": "fichas/E60-ER-005.json",
  "composicion": "E60LargoSalas",
  "tramos": 10,
@@ -26,7 +26,7 @@
  "miniatura": "remotion/publicacion/E60ES-ER-005_miniatura.jpg",
  "titulo": "La mina del silencio || Escape Room #5",
  "youtube_title": "La mina del silencio || Escape Room #5",
- "youtube_description": "La jaula del montacargas te deja a trescientos metros bajo tierra y el cable cae a tus pies. Mina de San Elías, cerrada desde el derrumbe de 1958: tu farol tiene aceite para una hora y cuatro puertas te separan de la superficie.\n\nLos 4 acertijos:\n💡 Las lámparas del capataz: cinco lámparas, tres encendidas y una regla a lápiz. ¿Qué número abre la taquilla?\n🪵 El entibado: un marco de vigas con dos postes y un travesaño. ¿Cuántos triángulos sostienen el techo?\n🌉 El puente de la grieta: cuatro mineros, una tabla para dos y un farol con 17 minutos de aceite. ¿Cómo cruzáis todos?\n🪨 Los minerales a oscuras: un saco con cuarzo, malaquita y pirita. ¿Cuántas piedras echas para tener seguro dos piritas?\n\nTienes 20 segundos en cada puzle antes de la solución. Cuéntame en los comentarios cuántas puertas abriste sin mirar.\n\nCAPITULOS\n\n¿Te perdiste la sala anterior? Escape Room #4: El castillo sin amanecer, en el canal. El miércoles se abre la sala siguiente: activa la campanita para entrar el primero.\n\nContenido creado con ayuda de IA (voces sintéticas y escenas 3D generadas por ordenador).\n\n#escaperoom #acertijos #logica #enigmas #enigma60",
+ "youtube_description": "La jaula del montacargas te deja a trescientos metros bajo tierra y el cable cae a tus pies. Mina de San Elías, cerrada desde el derrumbe de 1958: tu farol tiene aceite para una hora y cuatro puertas te separan de la superficie.\n\nLos 4 acertijos:\n💡 Las lámparas del capataz: cinco lámparas, tres encendidas y una regla a lápiz. ¿Qué número abre la taquilla?\n🪵 El entibado: un marco de vigas con dos postes y un travesaño. ¿Cuántos triángulos sostienen el techo?\n🌉 El puente de la grieta: cuatro mineros, una tabla para dos y un farol con 17 minutos de aceite. ¿Cómo cruzáis todos?\n🪨 Los minerales a oscuras: un saco con cuarzo, malaquita y pirita. ¿Cuántas piedras echas para tener seguro dos piritas?\n\nTienes 20 segundos en cada puzle antes de la solución. Cuéntame en los comentarios cuántas puertas abriste sin mirar.\n\n0:00 El fondo del pozo\n0:33 La caseta del capataz\n2:04 La galería norte\n4:01 La grieta\n5:53 La jaula del montacargas\n7:30 La salida\n\n¿Te perdiste la sala anterior? Escape Room #4: El castillo sin amanecer, en el canal. El miércoles se abre la sala siguiente: activa la campanita para entrar el primero.\n\nContenido creado con ayuda de IA (voces sintéticas y escenas 3D generadas por ordenador).\n\n#escaperoom #acertijos #logica #enigmas #enigma60",
  "tags": [
   "escape room",
   "acertijos",

@@ -732,7 +732,7 @@
  ],
  "estado": "BORRADOR_PENDIENTE_APROBACION",
  "version": "v1",
- "auditoria": "Puzles verificados por código: tools/verificar_er005.py → TODO OK (29/11). Familias nuevas comprobadas con tools/verificar_puzles_unicos.py.",
+ "auditoria": "Puzles verificados por código: tools/verificar_er005.py → TODO OK (29/11). Familias nuevas comprobadas con tools/verificar_puzles_unicos.py. QA técnica PASS (run 46247604896): 517,4 s (8:37), −14,5 LUFS, pico −1,0 dBFS. QA visual 29/11: fotogramas de prueba de los 4 puzles (enunciado, cuenta atrás, solución, puerta) y las 3 hojas de contactos revisados; paleta única (LAMPARA_COLOR, MINERAL_COLOR), paneles opacos, una sola tarjeta a la vez y objetos visibles. Capítulos medidos con las duraciones reales de la voz (props del render).",
  "nota": "Comentarios leídos el 29/11 (mg.comentarios_para_claude): 3 saludos en el avance del cap. 1, sin peticiones ni quejas que apliquen. Analítica 7 días: crecen alcance e impresiones en TikTok y Facebook; YouTube sin analítica por API.",
  "historial": [
   {
