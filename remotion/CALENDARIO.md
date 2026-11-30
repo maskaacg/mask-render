@@ -45,12 +45,26 @@ Horas de publicación (Madrid): vídeo largo 17:00 · cortos y avances 18:00.
 | Publicación | Tipo | video_id | Estado |
 |---|---|---|---|
 | Lun 30 | Escape Room #5 «La mina del silencio» (E60LargoSalas, 8:37) + avance «¿Qué número abre la taquilla?» | E60ES-ER-005 / E60ES-ER-005-AVANCE | Entregado v1 (dom 29, n.º 37 y 36), pendiente de APROBAR. Fuera del plazo de 48 h |
-| Mar 1 | Acertijo | E60ES-AC-20261201 | Pendiente |
-| Mié 2 | Escape Room #6 + avance 9:16 | E60ES-ER-006 / E60ES-ER-006-AVANCE | Pendiente |
+| Mar 1 | Acertijo «Las dos mechas del pirotécnico» (sala propia taller-pirotecnico-01, E60CortoSala + PuzlesMechas3D) | E60ES-AC-20261201 | Entregado v1 (lun 30/11, n.º 38, 89,8 s), pendiente de APROBAR. Fuera del plazo de 48 h |
+| Mié 2 | Escape Room #6 «El expreso de medianoche» (E60LargoSalas, 8:18) + avance «¿A qué ciudad iba la maleta?» | E60ES-ER-006 / E60ES-ER-006-AVANCE | Avance: Entregado v1 (lun 30/11, n.º 39, 86,0 s), pendiente de APROBAR. Largo: Entregado v1 (lun 30/11, n.º 40, 8:18), pendiente de APROBAR. Ambos dentro del plazo de 48 h |
 | Jue 3 | Acertijo | E60ES-AC-20261203 | Pendiente |
 | Vie 4 | Acertijo | E60ES-AC-20261204 | Pendiente |
 | Sáb 5 | Profundidad 600 #3 + avance (solo si el cap. 2 ya salió) | E60ES-S001-E03 / E60ES-S001-E03-AVANCE | Pendiente |
 | Dom 6 | Acertijo | E60ES-AC-20261206 | Pendiente |
+
+## Semana del 07/12/2026
+
+(Añadida por el productor el lun 30/11 con el patrón fijo; filas insertadas también en `mg.calendario`.)
+
+| Publicación | Tipo | video_id | Estado |
+|---|---|---|---|
+| Lun 7 | Escape Room #7 + avance 9:16 | E60ES-ER-007 / E60ES-ER-007-AVANCE | Pendiente |
+| Mar 8 | Acertijo | E60ES-AC-20261208 | Pendiente |
+| Mié 9 | Escape Room #8 + avance 9:16 | E60ES-ER-008 / E60ES-ER-008-AVANCE | Pendiente |
+| Jue 10 | Acertijo | E60ES-AC-20261210 | Pendiente |
+| Vie 11 | Acertijo | E60ES-AC-20261211 | Pendiente |
+| Sáb 12 | Profundidad 600 #4 + avance (solo si el cap. 3 ya salió) | E60ES-S001-E04 / E60ES-S001-E04-AVANCE | Pendiente |
+| Dom 13 | Acertijo | E60ES-AC-20261213 | Pendiente |
 
 Cada vídeo del calendario debe estar también en Neon (`mg.calendario`: video_id, publica_en, tipo,
 notas): el bucle autónomo lo usa para detectar retrasos. Al añadir una semana, insertar sus filas.

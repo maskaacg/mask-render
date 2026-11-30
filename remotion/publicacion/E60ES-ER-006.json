@@ -1,0 +1,49 @@
+{
+ "video_id": "E60ES-ER-006",
+ "version": "v1",
+ "canal": "ENIGMA_60",
+ "perfil_upload_post": "enigama60",
+ "encargo_master": "E60ES-ER-006-v1-20261130-115800",
+ "run_id": 46404875070,
+ "zona": "Europe/Madrid",
+ "sha256": "438ae0fe65cb2baf74c96135e9744807ced61773811bd9ba5e538e3fec75538b",
+ "historial": [
+  {
+   "version": "v1",
+   "motivo_cambio": "Producción nueva de la semana 30/11 (Claude, productor automático, 30/11)",
+   "corrector": "Claude"
+  }
+ ],
+ "estado_aprobacion": "v1 entregada (30/11), pendiente de APROBAR",
+ "ficha": "fichas/E60-ER-006.json",
+ "composicion": "E60LargoSalas",
+ "tramos": 10,
+ "formato": "YouTube 16:9",
+ "plataformas": [
+  "youtube"
+ ],
+ "programado": "2026-12-02T17:00:00",
+ "miniatura": "remotion/publicacion/E60ES-ER-006_miniatura.jpg",
+ "titulo": "El expreso de medianoche || Escape Room #6",
+ "youtube_title": "El expreso de medianoche || Escape Room #6",
+ "youtube_description": "Te despiertas en el expreso de medianoche: tu vagón está vacío, las puertas cerradas por fuera, el revisor ha desaparecido y el tren no para. Al final de la línea hay un puente que lleva años cortado. Cuatro vagones hasta la locomotora.\n\nLos 4 acertijos:\n🧳 La maleta sin etiqueta: siete fichas de madera y cuatro ciudades en el tablero. ¿A qué ciudad iba la maleta?\n🔢 Las nueve taquillas: del 1 al 9, solo se leen el 2 y el 7, y todas las filas, columnas y diagonales suman igual. ¿Qué número tiene la de abajo a la derecha?\n💡 Los tres interruptores: tres interruptores, una despensa sin rendija y una sola visita. ¿Cómo sabes cuál enciende la lámpara?\n🚂 El regulador de freno: el tren subió el puerto a 30 km/h y lo bajó a 90 por la misma vía. ¿En qué marca pones el regulador?\n\nTienes 20 segundos en cada puzle antes de la solución. Cuéntame en los comentarios cuántas puertas abriste sin mirar.\n\n0:00 El último vagón\n0:30 El furgón de equipajes\n2:02 El coche cama\n3:52 El vagón restaurante\n5:39 La locomotora\n7:24 El puente\n\n¿Te perdiste la sala anterior? Escape Room #5: La mina del silencio, en el canal. La próxima sala se abre la semana que viene: activa la campanita para entrar el primero.\n\nContenido creado con ayuda de IA (voces sintéticas y escenas 3D generadas por ordenador).\n\n#escaperoom #acertijos #logica #enigmas #enigma60",
+ "tags": [
+  "escape room",
+  "acertijos",
+  "acertijos de lógica",
+  "enigmas",
+  "puzles",
+  "tren",
+  "escape room virtual",
+  "acertijos con respuesta",
+  "enigma 60",
+  "retos de lógica"
+ ],
+ "youtube": {
+  "categoryId": "24",
+  "privacyStatus": "public",
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true,
+  "defaultLanguage": "es"
+ }
+}
