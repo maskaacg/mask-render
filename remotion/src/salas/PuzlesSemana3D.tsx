@@ -2,6 +2,7 @@ import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {Easing, interpolate} from 'remotion';
 import {PUZLES_MINA} from './PuzlesMina3D';
+import {PUZLES_MECHAS} from './PuzlesMechas3D';
 
 // ENIGMA 60 · Mecanismos 3D de la semana 23-29/11/2026 (Claude, 22/11/2026).
 // Cada puzle es un objeto 3D dentro de su sala (orden del Propietario, 16/11): lo que se ve es lo que se
@@ -479,4 +480,5 @@ export const PUZLES_3D: Record<string, {C: React.FC<P>; sombras?: boolean}> = {
 	campanas: {C: Campanas},
 	esclusa: {C: Esclusa},
 	...PUZLES_MINA, // Escape Room #5 «La mina del silencio» (29/11)
+	...PUZLES_MECHAS, // acertijo del mar 1/12 «Las dos mechas del pirotécnico»
 };
