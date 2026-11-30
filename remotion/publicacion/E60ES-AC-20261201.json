@@ -1,0 +1,61 @@
+{
+ "video_id": "E60ES-AC-20261201",
+ "version": "v1",
+ "canal": "ENIGMA_60",
+ "perfil_upload_post": "enigama60",
+ "encargo_master": "E60ES-AC-20261201-v1-20261130-102043",
+ "run_id": 46389636049,
+ "zona": "Europe/Madrid",
+ "sha256": "a586e730f6b2a1fca0a9adb0a2b2aa09ba88df71170901a0227fb3be1eeeb1a9",
+ "historial": [
+  {
+   "version": "v1",
+   "motivo_cambio": "Producción nueva de la semana 30/11 (Claude, productor automático, 30/11)",
+   "corrector": "Claude"
+  }
+ ],
+ "estado_aprobacion": "v1 entregada (30/11), pendiente de APROBAR",
+ "ficha": "fichas/E60-2026-12-01-corto.json",
+ "composicion": "E60CortoSala",
+ "formato": "TikTok / Reels / Shorts 9:16",
+ "plataformas": [
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "pendiente_conectar": [
+  "instagram"
+ ],
+ "portada": "remotion/publicacion/E60ES-AC-20261201_portada.jpg",
+ "youtube": {
+  "categoryId": "24",
+  "privacyStatus": "public",
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true,
+  "defaultLanguage": "es"
+ },
+ "tiktok": {
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "cover_timestamp_ms": 1000
+ },
+ "facebook": {
+  "facebook_media_type": "REELS",
+  "facebook_is_ai_generated": true
+ },
+ "programado": "2026-12-01T18:00:00",
+ "titulo": "Dos mechas de una hora: ¿cómo mides 45 minutos? 🔥",
+ "youtube_title": "Dos mechas de una hora: ¿cómo mides 45 minutos? 🔥 #shorts #acertijos",
+ "youtube_description": "Dos mechas que tardan una hora cada una en arder, pero de forma irregular: media mecha no es media hora. No puedes cortarlas ni medirlas, solo encenderlas por sus puntas. ¿Cómo cuentas 45 minutos exactos para abrir la puerta? 15 segundos y solución explicada. Contenido creado con ayuda de IA. #shorts #acertijos #logica",
+ "tiktok_title": "Dos mechas de una hora que arden de forma irregular y una caja de cerillas. Sin reloj, ¿cómo cuentas 45 minutos exactos? Solución explicada en el vídeo. #acertijos #logica #enigma #retomental",
+ "facebook_title": "¿Cómo mides 45 minutos con dos mechas?",
+ "facebook_description": "Cada mecha tarda una hora, pero arde de forma irregular. Sin reloj, ¿cómo cuentas 45 minutos? Solución en el vídeo. ENIGMA 60. Contenido creado con ayuda de IA. #acertijos #logica",
+ "tags": [
+  "acertijos",
+  "mechas",
+  "lógica",
+  "ingenio",
+  "shorts",
+  "enigma 60"
+ ]
+}
