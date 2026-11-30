@@ -146,7 +146,7 @@
  "fin_solucion": "l09",
  "estado": "BORRADOR_PENDIENTE_APROBACION",
  "aviso_ia": "Contenido creado con ayuda de IA",
- "auditoria": "Puzle P1 de E60ES-ER-006, verificado por código en tools/verificar_er006.py → TODO OK (30/11). QA visual en local (fotogramas 1, 25, 45, 62, 66, 72, 80 s): sin textos superpuestos, paneles opacos, fichas legibles y colores del tablero coherentes con la voz. Pendiente: hoja de contactos del render real y portada del máster.",
+ "auditoria": "Puzle P1 de E60ES-ER-006, verificado por código en tools/verificar_er006.py → TODO OK (30/11). QA visual en local (fotogramas 1, 25, 45, 62, 66, 72, 80 s): sin textos superpuestos, paneles opacos, fichas legibles y colores del tablero coherentes con la voz. QA técnica PASS (run 46391123140): 86,0 s, −14,3 LUFS, pico −1,4 dBFS. Hoja de contactos del render real y fotogramas finales del máster (74, 78, 82 s) revisados. Portada JPG del máster a 1,0 s.",
  "motor_voz": "chatterbox",
  "version": "v1",
  "historial": [

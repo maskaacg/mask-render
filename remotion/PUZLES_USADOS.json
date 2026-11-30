@@ -201,6 +201,26 @@
    "video_id": "E60ES-AC-20261201",
    "puzle": "Las dos mechas del pirotécnico",
    "familia": "mechas_tiempo"
+  },
+  {
+   "video_id": "E60ES-ER-006",
+   "puzle": "P1 La maleta sin etiqueta",
+   "familia": "anagrama_destino"
+  },
+  {
+   "video_id": "E60ES-ER-006",
+   "puzle": "P2 Las nueve taquillas",
+   "familia": "cuadrado_magico_3x3"
+  },
+  {
+   "video_id": "E60ES-ER-006",
+   "puzle": "P3 Los tres interruptores",
+   "familia": "interruptores_calor"
+  },
+  {
+   "video_id": "E60ES-ER-006",
+   "puzle": "P4 El regulador de freno",
+   "familia": "velocidad_media_armonica"
   }
  ],
  "pendientes_de_sustituir": [],
@@ -305,6 +325,12 @@
    "video_id": "E60ES-AC-20261201",
    "sala": "taller-pirotecnico-01",
    "firma": "piedra|losas|lampara"
+  },
+  {
+   "video_id": "E60ES-ER-006",
+   "sala": "expreso-medianoche",
+   "firma": "tren",
+   "nota": "4 salas: tablas|tablones|luna, papel|damero|lampara, azulejo|losas|lampara, chapa|rejilla|chimenea; y su avance"
   }
  ]
 }
