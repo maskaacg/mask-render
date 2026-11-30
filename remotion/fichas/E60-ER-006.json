@@ -185,7 +185,6 @@
     "quince": "b06",
     "fila": "b07",
     "resto": "b08",
-    "marca": "b03b",
     "abre": "b09"
    },
    "camara": {
@@ -814,6 +813,11 @@
    "version": "v1",
    "fecha": "2026-11-30",
    "cambios": "Producción nueva (Claude, productor automático) con E60LargoSalas: 4 salas 3D del tren y 4 mecanismos nuevos (src/salas/PuzlesTren3D.tsx)."
+  },
+  {
+   "version": "v1",
+   "fecha": "2026-11-30",
+   "cambios": "2.º render de v1 antes de entregar (QA visual del render 46391071143): la taquilla de abajo a la derecha se iluminaba al oír «la taquilla del ocho» antes de la cuenta atrás y destripaba la respuesta; se quita ese resalte."
   }
  ],
  "video_id": "E60ES-ER-006"
