@@ -221,6 +221,16 @@
    "video_id": "E60ES-ER-006",
    "puzle": "P4 El regulador de freno",
    "familia": "velocidad_media_armonica"
+  },
+  {
+   "familia": "vasos_alternos_un_toque",
+   "puzle": "Los seis vasos del tabernero",
+   "video_id": "E60ES-AC-20261203"
+  },
+  {
+   "familia": "avance_con_retroceso",
+   "puzle": "El caracol del invernadero",
+   "video_id": "E60ES-AC-20261204"
   }
  ],
  "pendientes_de_sustituir": [],
@@ -331,6 +341,16 @@
    "sala": "expreso-medianoche",
    "firma": "tren",
    "nota": "4 salas: tablas|tablones|luna, papel|damero|lampara, azulejo|losas|lampara, chapa|rejilla|chimenea; y su avance"
+  },
+  {
+   "firma": "ladrillo|tablones|chimenea",
+   "sala": "taberna-puerto-01",
+   "video_id": "E60ES-AC-20261203"
+  },
+  {
+   "firma": "azulejo|damero|luna",
+   "sala": "invernadero-botanico-01",
+   "video_id": "E60ES-AC-20261204"
   }
  ]
 }

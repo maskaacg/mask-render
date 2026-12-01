@@ -1,0 +1,61 @@
+{
+ "video_id": "E60ES-AC-20261203",
+ "version": "v1",
+ "canal": "ENIGMA_60",
+ "perfil_upload_post": "enigama60",
+ "encargo_master": "E60ES-AC-20261203-v1-20261201-102127",
+ "run_id": 46615649912,
+ "zona": "Europe/Madrid",
+ "sha256": "b2a14a38f11c743a603c2f39382b8c17e3456b899b24542ae75679a9a46cb538",
+ "historial": [
+  {
+   "version": "v1",
+   "motivo_cambio": "Producción nueva de la semana 30/11 (Claude, productor automático, 1/12)",
+   "corrector": "Claude"
+  }
+ ],
+ "estado_aprobacion": "v1 entregada (1/12), pendiente de APROBAR",
+ "ficha": "fichas/E60-2026-12-03-corto.json",
+ "composicion": "E60CortoSala",
+ "formato": "TikTok / Reels / Shorts 9:16",
+ "plataformas": [
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "pendiente_conectar": [
+  "instagram"
+ ],
+ "portada": "remotion/publicacion/E60ES-AC-20261203_portada.jpg",
+ "youtube": {
+  "categoryId": "24",
+  "privacyStatus": "public",
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true,
+  "defaultLanguage": "es"
+ },
+ "tiktok": {
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "cover_timestamp_ms": 1000
+ },
+ "facebook": {
+  "facebook_media_type": "REELS",
+  "facebook_is_ai_generated": true
+ },
+ "programado": "2026-12-03T18:00:00",
+ "titulo": "Seis vasos y un solo toque: ¿cuál mueves? 🍷",
+ "youtube_title": "Seis vasos y un solo toque: ¿cuál mueves? 🍷 #shorts #acertijos",
+ "youtube_description": "Seis vasos en la barra de una taberna: los tres de la izquierda llenos de vino y los tres de la derecha vacíos. Tienes que dejarlos alternados —lleno, vacío, lleno…— pero los vasos no se pueden cambiar de sitio y solo puedes tocar uno, una sola vez. ¿Qué vaso tocas y qué haces con él? 15 segundos y solución explicada. Contenido creado con ayuda de IA. #shorts #acertijos #logica",
+ "tiktok_title": "Tres vasos llenos y tres vacíos. Déjalos alternados tocando UN solo vaso y sin cambiarlo de sitio. ¿Cuál tocas? Solución explicada en el vídeo. #acertijos #logica #enigma #retomental",
+ "facebook_title": "Seis vasos: ¿cuál tocas para alternarlos?",
+ "facebook_description": "Tres vasos llenos y tres vacíos. Solo puedes tocar uno y no puedes cambiarlo de sitio. ¿Cómo los dejas alternados? Solución en el vídeo. ENIGMA 60. Contenido creado con ayuda de IA. #acertijos #logica",
+ "tags": [
+  "acertijos",
+  "vasos",
+  "lógica",
+  "ingenio",
+  "shorts",
+  "enigma 60"
+ ]
+}
