@@ -1,0 +1,198 @@
+{
+ "id": "E60-2026-12-03-corto",
+ "marca": "ENIGMA_60",
+ "idioma": "es",
+ "formato": "corto",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "titulo": "Los seis vasos del tabernero",
+ "numero": 12,
+ "escena": "sala_propia",
+ "modo": "puzle",
+ "pensar_s": 15,
+ "tinte": "#b0303f",
+ "gancho": true,
+ "gancho_texto": "Toca un solo vaso",
+ "puzle": {
+  "tipo": "vasos",
+  "mecanica": "INGENIO",
+  "familia": "vasos_alternos_un_toque",
+  "respuesta": "coger el vaso 2, verter su vino en el vaso 5 y devolverlo a su hueco",
+  "verificacion": "tools/verificar_vasos_20261203.py",
+  "cuentas": [
+   {
+    "linea": "l07",
+    "texto": "Vaso 2 → su vino al vaso 5",
+    "ok": null
+   },
+   {
+    "linea": "l08",
+    "texto": "Lleno · vacío · lleno · vacío · lleno · vacío",
+    "ok": null
+   },
+   {
+    "linea": "l09",
+    "texto": "Un solo vaso tocado ✓",
+    "ok": true
+   }
+  ]
+ },
+ "solucion_reserva": null,
+ "lineas": [
+  {
+   "id": "l01",
+   "fase": "intro",
+   "texto": "Taberna del puerto, hora de cerrar. El tabernero te reta: si resuelves su juego, te da la llave de la trastienda; si fallas, pagas tú la última ronda."
+  },
+  {
+   "id": "l02",
+   "fase": "intro",
+   "texto": "Sobre la barra hay seis vasos en fila. Los tres de la izquierda están llenos de vino. Los tres de la derecha, vacíos."
+  },
+  {
+   "id": "l03",
+   "fase": "enunciado",
+   "texto": "Tienes que dejarlos alternados: lleno, vacío, lleno, vacío, lleno, vacío."
+  },
+  {
+   "id": "l04",
+   "fase": "enunciado",
+   "texto": "Los vasos están encajados en la barra y no se pueden cambiar de sitio. Y solo puedes tocar un vaso, una sola vez."
+  },
+  {
+   "id": "l05",
+   "fase": "enunciado",
+   "texto": "¿Qué vaso tocas, y qué haces con él?"
+  },
+  {
+   "id": "l06",
+   "fase": "solucion",
+   "texto": "Coge el segundo vaso empezando por la izquierda, el del medio de los llenos."
+  },
+  {
+   "id": "l07",
+   "fase": "solucion",
+   "texto": "Vierte todo su vino en el quinto vaso, el del medio de los vacíos, y vuelve a dejarlo en su hueco."
+  },
+  {
+   "id": "l08",
+   "fase": "solucion",
+   "texto": "Ahora el segundo está vacío y el quinto, lleno. Mira la fila: lleno, vacío, lleno, vacío, lleno, vacío."
+  },
+  {
+   "id": "l09",
+   "fase": "solucion",
+   "texto": "Nadie dijo que no pudieras verter. Has tocado un solo vaso, y el tabernero te da la llave."
+  },
+  {
+   "id": "l10",
+   "fase": "cta",
+   "texto": "¿Pensaste en mover el vaso o en verterlo? Cuéntalo en los comentarios."
+  },
+  {
+   "id": "l11",
+   "fase": "cta",
+   "texto": "Mañana, otra habitación cerrada te espera."
+  }
+ ],
+ "pizarra": {
+  "desde": "l03",
+  "filas": [
+   {
+    "etiqueta": "LLENOS",
+    "texto": "vasos 1, 2 y 3"
+   },
+   {
+    "etiqueta": "VACÍOS",
+    "texto": "vasos 4, 5 y 6"
+   },
+   {
+    "etiqueta": "OBJETIVO",
+    "texto": "lleno, vacío, lleno, vacío…"
+   },
+   {
+    "etiqueta": "REGLA",
+    "texto": "toca 1 vaso, sin cambiarlo de sitio"
+   }
+  ],
+  "pregunta": "¿Qué vaso tocas?"
+ },
+ "camara": {
+  "alto": 0.6,
+  "dist": 2.0,
+  "mira": 0.42,
+  "fov": 52
+ },
+ "fin_solucion": "l09",
+ "cta_texto": "ENIGMA 60 · una habitación nueva cada día",
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "aviso_ia": "Contenido creado con ayuda de IA",
+ "auditoria": "1/12 (Claude): solución única comprobada por código con tools/verificar_vasos_20261203.py (TODO OK: 15 acciones de un toque exploradas —verter en un vaso vacío, vaciar o tocar uno vacío—; solo «verter 2 en 5» deja lleno-vacío alternado; el patrón inverso es imposible; si se permitiera cambiar de sitio habría otra respuesta, por eso la regla de vasos encajados está en el enunciado). Familia vasos_alternos_un_toque y sala taberna-puerto-01 (ladrillo|tablones|chimenea) sin repetir (verificar_puzles_unicos OK). QA visual en local con duraciones estimadas (fotogramas 1, 15, 30, 45, 56, 62, 63, 64, 66, 72, 80, 88 s): el vino es VINO_COLOR en escena y no se nombra otro color; un solo panel a la vez arriba, opaco 0,95; subtítulos en su franja; los seis vasos, sus números y el chorro en cuadro. Corregido tras la 1.ª tanda: vasos llenos hasta el borde que parecían de plástico (nivel al 72 %) y cámara más cercana.",
+ "motor_voz": "chatterbox",
+ "version": "v1",
+ "historial": [
+  {
+   "version": "v1",
+   "fecha": "2026-12-01",
+   "cambios": "Producción nueva (Claude, productor automático): seis vasos de cristal en una barra 3D; el vaso 2 se levanta, vierte su vino en el 5 y vuelve a su hueco. Sin comentarios nuevos de la comunidad (mg.comentarios_para_claude vacío el 1/12)."
+  }
+ ],
+ "duracion_objetivo_s": 100,
+ "sala": {
+  "id": "taberna-puerto-01",
+  "nombre": "La taberna del puerto",
+  "ancho": 5.0,
+  "fondo": 5.6,
+  "alto": 2.8,
+  "pared": {
+   "patron": "ladrillo",
+   "color": "#7a4a36",
+   "color2": "#3a2418"
+  },
+  "suelo": {
+   "patron": "tablones",
+   "color": "#6a4a30",
+   "color2": "#36241a"
+  },
+  "techo": "#140e0a",
+  "luz": {
+   "tipo": "chimenea",
+   "color": "#ffc890",
+   "intensidad": 1.25
+  },
+  "niebla": "#0c0806",
+  "puzle_en": "mesa",
+  "mesa": {
+   "color": "#3a2414"
+  },
+  "atrezo": [
+   {
+    "tipo": "barril",
+    "pared": "N",
+    "x": -1.6
+   },
+   {
+    "tipo": "barril",
+    "pared": "N",
+    "x": -1.0
+   },
+   {
+    "tipo": "estanteria",
+    "pared": "O",
+    "x": 0.4
+   },
+   {
+    "tipo": "chimenea",
+    "pared": "E",
+    "x": 0.2
+   },
+   {
+    "tipo": "cuadro",
+    "pared": "N",
+    "x": 1.3,
+    "color": "#2a3a4a"
+   }
+  ]
+ }
+}
