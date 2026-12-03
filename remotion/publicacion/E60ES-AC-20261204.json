@@ -1,0 +1,61 @@
+{
+ "video_id": "E60ES-AC-20261204",
+ "version": "v1",
+ "canal": "ENIGMA_60",
+ "perfil_upload_post": "enigama60",
+ "encargo_master": "E60ES-AC-20261204-v1-20261201-102204",
+ "run_id": 46615751740,
+ "zona": "Europe/Madrid",
+ "sha256": "f067e9a7a345483e31f28f20dcc2917420cb641e05995e2d8f83e609e8abfe83",
+ "historial": [
+  {
+   "version": "v1",
+   "motivo_cambio": "Producción nueva de la semana 30/11 (Claude, productor automático, 1/12)",
+   "corrector": "Claude"
+  }
+ ],
+ "estado_aprobacion": "v1 entregada (1/12), pendiente de APROBAR",
+ "ficha": "fichas/E60-2026-12-04-corto.json",
+ "composicion": "E60CortoSala",
+ "formato": "TikTok / Reels / Shorts 9:16",
+ "plataformas": [
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "pendiente_conectar": [
+  "instagram"
+ ],
+ "portada": "remotion/publicacion/E60ES-AC-20261204_portada.jpg",
+ "youtube": {
+  "categoryId": "24",
+  "privacyStatus": "public",
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true,
+  "defaultLanguage": "es"
+ },
+ "tiktok": {
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "cover_timestamp_ms": 1000
+ },
+ "facebook": {
+  "facebook_media_type": "REELS",
+  "facebook_is_ai_generated": true
+ },
+ "programado": "2026-12-04T18:00:00",
+ "titulo": "Sube 3 y resbala 2: ¿qué día sale el caracol? 🐌",
+ "youtube_title": "Sube 3 y resbala 2: ¿qué día sale el caracol? 🐌 #shorts #acertijos",
+ "youtube_description": "Un caracol en el fondo de un tubo de cristal de 10 cm. Cada día sube 3 cm y cada noche resbala 2. El número del candado del invernadero es el día en que llega al borde. ¿Qué día llega arriba? 15 segundos y solución explicada. Contenido creado con ayuda de IA. #shorts #acertijos #logica",
+ "tiktok_title": "Un caracol sube 3 cm de día y resbala 2 de noche en un tubo de 10 cm. ¿Qué día llega arriba? ¿Has dicho 10? Solución explicada en el vídeo. #acertijos #logica #enigma #retomental",
+ "facebook_title": "¿Qué día sale el caracol del tubo?",
+ "facebook_description": "Tubo de 10 cm. De día sube 3 cm, de noche resbala 2. ¿Qué día llega al borde? Solución en el vídeo. ENIGMA 60. Contenido creado con ayuda de IA. #acertijos #logica",
+ "tags": [
+  "acertijos",
+  "caracol",
+  "lógica",
+  "matemáticas",
+  "shorts",
+  "enigma 60"
+ ]
+}

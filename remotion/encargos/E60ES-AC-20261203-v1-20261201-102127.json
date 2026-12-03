@@ -1,0 +1,7 @@
+{
+ "encargo_id": "E60ES-AC-20261203-v1-20261201-102127",
+ "composicion": "E60CortoSala",
+ "ficha": "fichas/E60-2026-12-03-corto.json",
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "motivo": "v1: «Los seis vasos del tabernero», acertijo del jue 3/12, sala propia 3D, gancho 0-3 s, solución dentro del corto (productor automático de Claude, 1/12)"
+}

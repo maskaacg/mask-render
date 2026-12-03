@@ -1,0 +1,204 @@
+{
+ "id": "E60-2026-12-04-corto",
+ "marca": "ENIGMA_60",
+ "idioma": "es",
+ "formato": "corto",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "titulo": "El caracol del invernadero",
+ "numero": 13,
+ "escena": "sala_propia",
+ "modo": "puzle",
+ "pensar_s": 15,
+ "tinte": "#5a8a3a",
+ "gancho": true,
+ "gancho_texto": "¿Qué día llega arriba?",
+ "puzle": {
+  "tipo": "caracol",
+  "mecanica": "LOGICA",
+  "familia": "avance_con_retroceso",
+  "respuesta": "el día 8: tras 7 noches está en el cm 7 y el día 8 sube 3 hasta el borde (10 cm), donde ya no resbala",
+  "verificacion": "tools/verificar_caracol_20261204.py",
+  "cuentas": [
+   {
+    "linea": "l06",
+    "texto": "¿1 cm al día → 10 días? ✗",
+    "ok": false
+   },
+   {
+    "linea": "l07",
+    "texto": "7 noches → está en el cm 7",
+    "ok": null
+   },
+   {
+    "linea": "l08",
+    "texto": "Día 8: 7 + 3 = 10 → borde, ya no resbala",
+    "ok": null
+   },
+   {
+    "linea": "l09",
+    "texto": "Candado: 8 ✓",
+    "ok": true
+   }
+  ]
+ },
+ "solucion_reserva": null,
+ "lineas": [
+  {
+   "id": "l01",
+   "fase": "intro",
+   "texto": "Invernadero del botánico, noche cerrada. La puerta tiene un candado de un solo número, y el botánico te ha dejado una nota sobre la mesa."
+  },
+  {
+   "id": "l02",
+   "fase": "intro",
+   "texto": "Junto a la nota hay un tubo de cristal de diez centímetros, marcado centímetro a centímetro, con un caracol en el fondo."
+  },
+  {
+   "id": "l03",
+   "fase": "enunciado",
+   "texto": "La nota dice: cada día, el caracol sube tres centímetros. Cada noche, mientras duerme, resbala dos."
+  },
+  {
+   "id": "l04",
+   "fase": "enunciado",
+   "texto": "El número del candado es el día en que el caracol llega, por fin, al borde del tubo."
+  },
+  {
+   "id": "l05",
+   "fase": "enunciado",
+   "texto": "¿Qué día llega arriba?"
+  },
+  {
+   "id": "l06",
+   "fase": "solucion",
+   "texto": "La trampa es pensar que avanza un centímetro al día y que tarda diez días."
+  },
+  {
+   "id": "l07",
+   "fase": "solucion",
+   "texto": "Eso vale mientras resbala: sube tres, baja dos. Al terminar la séptima noche, está en el centímetro siete."
+  },
+  {
+   "id": "l08",
+   "fase": "solucion",
+   "texto": "Pero el octavo día sube tres desde el siete: llega a diez, toca el borde, y ya no resbala más."
+  },
+  {
+   "id": "l09",
+   "fase": "solucion",
+   "texto": "Día ocho. Gira la rueda del candado al ocho, y la puerta del invernadero se abre."
+  },
+  {
+   "id": "l10",
+   "fase": "cta",
+   "texto": "¿Dijiste diez? Cuéntalo en los comentarios: no eres el único."
+  },
+  {
+   "id": "l11",
+   "fase": "cta",
+   "texto": "Mañana, otra habitación cerrada te espera."
+  }
+ ],
+ "pizarra": {
+  "desde": "l03",
+  "filas": [
+   {
+    "etiqueta": "TUBO",
+    "texto": "10 cm de alto"
+   },
+   {
+    "etiqueta": "DE DÍA",
+    "texto": "sube 3 cm",
+    "color": "#ffd27a"
+   },
+   {
+    "etiqueta": "DE NOCHE",
+    "texto": "resbala 2 cm",
+    "color": "#8fb4ff"
+   },
+   {
+    "etiqueta": "CANDADO",
+    "texto": "el día en que llega al borde"
+   }
+  ],
+  "pregunta": "¿Qué día llega arriba?"
+ },
+ "camara": {
+  "alto": 0.66,
+  "dist": 2.2,
+  "mira": 0.53,
+  "fov": 52
+ },
+ "fin_solucion": "l09",
+ "cta_texto": "ENIGMA 60 · una habitación nueva cada día",
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "aviso_ia": "Contenido creado con ayuda de IA",
+ "auditoria": "1/12 (Claude): solución única comprobada por código con tools/verificar_caracol_20261204.py (TODO OK: simulación día a día y continua; llega el día 8 a 10 cm exactos; tras la 7.ª noche está en 7 cm; la respuesta ingenua, 10, es distinta y es la trampa que explica l06). Familia avance_con_retroceso y sala invernadero-botanico-01 (azulejo|damero|luna) sin repetir (verificar_puzles_unicos OK). QA visual en local con duraciones estimadas (fotogramas 1, 22, 40, 55, 60, 63, 68, 70, 72, 77, 87 s): DÍA/NOCHE con los mismos colores en rótulos de escena y pizarra; un solo panel a la vez arriba, opaco 0,95; subtítulos en su franja; tubo, regla 0-10, caracol y candado en cuadro. Corregido tras la 1.ª tanda: tubo demasiado opaco y caracol pequeño (×1,5), decimales con coma, caracol ya no se da la vuelta de noche. QA técnica PASS (run 46615751740): 86,3 s, −14,5 LUFS, pico −1,4 dBFS. Hoja de contactos del render real revisada (0-72 s) y fotogramas del máster a 73, 76, 79, 82 y 85 s: caracol en 10 cm con el borde en turquesa, candado abierto en 8, sin textos superpuestos. Portada JPG del máster a 1,0 s.",
+ "motor_voz": "chatterbox",
+ "version": "v1",
+ "historial": [
+  {
+   "version": "v1",
+   "fecha": "2026-12-01",
+   "cambios": "Producción nueva (Claude, productor automático): tubo de cristal 3D con regla de 0 a 10 cm, caracol que sube y resbala día a día con contador, y candado que gira al 8. Sin comentarios nuevos de la comunidad (mg.comentarios_para_claude vacío el 1/12)."
+  }
+ ],
+ "duracion_objetivo_s": 100,
+ "sala": {
+  "id": "invernadero-botanico-01",
+  "nombre": "El invernadero del botánico",
+  "ancho": 5.0,
+  "fondo": 5.6,
+  "alto": 3.0,
+  "pared": {
+   "patron": "azulejo",
+   "color": "#5f7a68",
+   "color2": "#2c3a30"
+  },
+  "suelo": {
+   "patron": "damero",
+   "color": "#7a7462",
+   "color2": "#2e2c24"
+  },
+  "techo": "#0e1410",
+  "luz": {
+   "tipo": "luna",
+   "color": "#cfe0ff",
+   "intensidad": 1.3
+  },
+  "niebla": "#080c0a",
+  "puzle_en": "mesa",
+  "mesa": {
+   "color": "#3a2e1e"
+  },
+  "atrezo": [
+   {
+    "tipo": "ventana",
+    "pared": "N",
+    "x": -1.2
+   },
+   {
+    "tipo": "ventana",
+    "pared": "N",
+    "x": 1.2
+   },
+   {
+    "tipo": "estanteria",
+    "pared": "O",
+    "x": -0.6
+   },
+   {
+    "tipo": "banco",
+    "pared": "E",
+    "x": 0.4
+   },
+   {
+    "tipo": "lampara_pie",
+    "pared": "E",
+    "x": -1.4
+   }
+  ]
+ }
+}

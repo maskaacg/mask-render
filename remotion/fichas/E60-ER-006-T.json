@@ -1,0 +1,214 @@
+{
+ "id": "E60-ER-006-T",
+ "marca": "ENIGMA_60",
+ "idioma": "es",
+ "formato": "corto",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "titulo": "¿A qué ciudad iba la maleta?",
+ "numero": 0,
+ "escena": "sala_propia",
+ "modo": "puzle",
+ "pensar_s": 15,
+ "tinte": "#c9a24a",
+ "gancho": true,
+ "gancho_texto": "7 fichas. ¿Qué destino?",
+ "puzle": {
+  "tipo": "maleta",
+  "mecanica": "DEDUCCION",
+  "familia": "anagrama_destino",
+  "vertical": true,
+  "fichas": "SLAVIEL",
+  "destino": [
+   0,
+   4,
+   6,
+   2,
+   3,
+   1,
+   5
+  ],
+  "destinos": [
+   "AVILÉS",
+   "VILLENA",
+   "SEVILLA",
+   "VALLS"
+  ],
+  "buena": 2,
+  "respuesta": "Sevilla",
+  "alias": {
+   "sol": "l06",
+   "fichas": "l03",
+   "trampa": "l08",
+   "abre": "l09"
+  },
+  "cuentas": [
+   {
+    "linea": "l07",
+    "texto": "S · E · V · I · L · L · A → 7 de 7 ✓",
+    "ok": true
+   },
+   {
+    "linea": "l08",
+    "texto": "AVILÉS: sobra una L ✗",
+    "ok": false
+   },
+   {
+    "linea": "l08",
+    "texto": "VILLENA: falta una N ✗",
+    "ok": false
+   }
+  ]
+ },
+ "lineas": [
+  {
+   "id": "l01",
+   "fase": "intro",
+   "texto": "Expreso de medianoche. El tren no para, y al final de la línea hay un puente cortado. En el furgón de equipajes, una maleta roja sin etiqueta."
+  },
+  {
+   "id": "l02",
+   "fase": "intro",
+   "texto": "La puerta al vagón siguiente tiene una rueda con cuatro ciudades. Solo gira una vez: si eliges mal, se bloquea."
+  },
+  {
+   "id": "l03",
+   "fase": "enunciado",
+   "texto": "Sobre la maleta, siete fichas de madera revueltas: ese, ele, a, uve, i, e y otra ele. El destino de la maleta abre la puerta."
+  },
+  {
+   "id": "l04",
+   "fase": "enunciado",
+   "texto": "La regla: las fichas forman el destino usando todas, sin que sobre ni falte ninguna. En el tablero: Avilés, Villena, Sevilla y Valls."
+  },
+  {
+   "id": "l05",
+   "fase": "enunciado",
+   "texto": "¿A qué ciudad iba la maleta?"
+  },
+  {
+   "id": "l06",
+   "fase": "solucion",
+   "texto": "A Sevilla."
+  },
+  {
+   "id": "l07",
+   "fase": "solucion",
+   "texto": "Ese, e, uve, i, ele, ele, a: siete fichas, y no sobra ninguna."
+  },
+  {
+   "id": "l08",
+   "fase": "solucion",
+   "texto": "Las otras son trampas: Avilés deja una ele suelta, y Villena necesita una ene que no está."
+  },
+  {
+   "id": "l09",
+   "fase": "solucion",
+   "texto": "La rueda se detiene en Sevilla y el cerrojo salta. Del forro de la maleta cae un billete: coche cama, plaza ocho."
+  },
+  {
+   "id": "l10",
+   "fase": "cta",
+   "texto": "Es la primera de las cuatro puertas de El expreso de medianoche. Las otras tres te esperan en el escape room completo, en YouTube."
+  },
+  {
+   "id": "l11",
+   "fase": "cta",
+   "texto": "¿Llegarás a la locomotora antes del puente?"
+  }
+ ],
+ "pizarra": {
+  "desde": "l03",
+  "filas": [
+   {
+    "etiqueta": "FICHAS",
+    "texto": "S · L · A · V · I · E · L"
+   },
+   {
+    "etiqueta": "REGLA",
+    "texto": "todas, sin que sobre ni falte"
+   },
+   {
+    "etiqueta": "DESTINOS",
+    "texto": "Avilés · Villena · Sevilla · Valls",
+    "color": "#ffe2b0"
+   }
+  ],
+  "pregunta": "¿A qué ciudad iba la maleta?"
+ },
+ "camara": {
+  "alto": 1.2,
+  "dist": 2.7,
+  "mira": 1.15,
+  "fov": 52
+ },
+ "fin_solucion": "l09",
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "aviso_ia": "Contenido creado con ayuda de IA",
+ "auditoria": "Puzle P1 de E60ES-ER-006, verificado por código en tools/verificar_er006.py → TODO OK (30/11). QA visual en local (fotogramas 1, 25, 45, 62, 66, 72, 80 s): sin textos superpuestos, paneles opacos, fichas legibles y colores del tablero coherentes con la voz. QA técnica PASS (run 46391123140): 86,0 s, −14,3 LUFS, pico −1,4 dBFS. Hoja de contactos del render real y fotogramas finales del máster (74, 78, 82 s) revisados. Portada JPG del máster a 1,0 s.",
+ "motor_voz": "chatterbox",
+ "version": "v1",
+ "historial": [
+  {
+   "version": "v1",
+   "fecha": "2026-11-30",
+   "cambios": "Avance de «El expreso de medianoche» (ER #6): el puzle 1 completo con su respuesta y la invitación al largo (Claude, productor automático). Sin petición de suscripción hablada (CRECIMIENTO §2)."
+  }
+ ],
+ "duracion_objetivo_s": 85,
+ "sala": {
+  "id": "tren-furgon",
+  "nombre": "El furgón de equipajes (expreso de medianoche)",
+  "ancho": 4.4,
+  "fondo": 6.0,
+  "alto": 2.7,
+  "pared": {
+   "patron": "tablas",
+   "color": "#5a3e28",
+   "color2": "#2a1c10"
+  },
+  "suelo": {
+   "patron": "tablones",
+   "color": "#4a3624",
+   "color2": "#20160e"
+  },
+  "techo": "#0e0c0a",
+  "luz": {
+   "tipo": "luna",
+   "color": "#c8d4ff",
+   "intensidad": 1.25
+  },
+  "niebla": "#07070a",
+  "puzle_en": "suelo",
+  "atrezo": [
+   {
+    "tipo": "caja",
+    "x": -1.7,
+    "z": 1.5,
+    "escala": 0.7,
+    "color": "#4a3020"
+   },
+   {
+    "tipo": "barril",
+    "pared": "E",
+    "x": 1.0,
+    "escala": 0.6,
+    "color": "#3a2818"
+   },
+   {
+    "tipo": "estanteria",
+    "pared": "O",
+    "x": 0.2,
+    "color": "#3a2414"
+   },
+   {
+    "tipo": "ventana",
+    "pared": "E",
+    "x": -0.6
+   }
+  ]
+ },
+ "cta_texto": "ESCAPE ROOM COMPLETO EN YOUTUBE",
+ "solucion_reserva": null
+}

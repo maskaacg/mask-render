@@ -1,0 +1,62 @@
+{
+ "video_id": "E60ES-ER-006-AVANCE",
+ "version": "v1",
+ "canal": "ENIGMA_60",
+ "perfil_upload_post": "enigama60",
+ "encargo_master": "E60ES-ER-006-AVANCE-v1-20261130-103010",
+ "run_id": 46391123140,
+ "zona": "Europe/Madrid",
+ "sha256": "d71d79dcc3ab17c8a1702adf61fa986e3e7688932d0cfedf7ffe14b533cd0f79",
+ "historial": [
+  {
+   "version": "v1",
+   "motivo_cambio": "Producción nueva de la semana 30/11 (Claude, productor automático, 30/11)",
+   "corrector": "Claude"
+  }
+ ],
+ "estado_aprobacion": "v1 entregada (30/11), pendiente de APROBAR",
+ "ficha": "fichas/E60-ER-006-T.json",
+ "composicion": "E60CortoSala",
+ "formato": "TikTok / Reels / Shorts 9:16",
+ "plataformas": [
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "pendiente_conectar": [
+  "instagram"
+ ],
+ "portada": "remotion/publicacion/E60ES-ER-006-AVANCE_portada.jpg",
+ "youtube": {
+  "categoryId": "24",
+  "privacyStatus": "public",
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true,
+  "defaultLanguage": "es"
+ },
+ "tiktok": {
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "cover_timestamp_ms": 1000
+ },
+ "facebook": {
+  "facebook_media_type": "REELS",
+  "facebook_is_ai_generated": true
+ },
+ "programado": "2026-12-02T18:00:00",
+ "requiere_publicado_antes": "E60ES-ER-006",
+ "titulo": "¿A qué ciudad iba la maleta? 🧳",
+ "youtube_title": "¿A qué ciudad iba la maleta? 🧳 #shorts #acertijos",
+ "youtube_description": "Siete fichas de madera sobre una maleta sin etiqueta, en el furgón de un tren que no para: S, L, A, V, I, E, L. Forman el destino usando todas, sin que sobre ni falte ninguna. En el tablero: Avilés, Villena, Sevilla y Valls. ¿A qué ciudad iba? Solución explicada en el vídeo, y tres puertas más en el escape room completo «El expreso de medianoche» del canal. Contenido creado con ayuda de IA. #shorts #acertijos #escaperoom",
+ "tiktok_title": "Siete fichas sobre una maleta: S, L, A, V, I, E, L. Usando todas, ¿a qué ciudad iba: Avilés, Villena, Sevilla o Valls? Solución en el vídeo y el escape room completo en YouTube (ENIGMA 60). #acertijos #escaperoom #logica #enigma #retomental",
+ "facebook_title": "¿A qué ciudad iba la maleta?",
+ "facebook_description": "Siete fichas y cuatro ciudades: solo una usa todas las fichas sin que sobre ni falte ninguna. Solución en el vídeo; el escape room completo, en YouTube (ENIGMA 60). Contenido creado con ayuda de IA. #acertijos #escaperoom",
+ "tags": [
+  "acertijos",
+  "escape room",
+  "anagrama",
+  "tren",
+  "shorts",
+  "enigma 60"
+ ]
+}

@@ -1,0 +1,824 @@
+{
+ "marca": "ENIGMA_60",
+ "idioma": "es",
+ "formato": "escape_room_16x9",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 24,
+ "tipo_largo": "escape",
+ "temporada": "escape",
+ "pensar_s": 20,
+ "motor_voz": "chatterbox",
+ "apertura_s": 1.6,
+ "titulo_s": 4.0,
+ "transicion_s": 3.5,
+ "pantalla_final_s": 20,
+ "aviso_ia": "Contenido creado con ayuda de IA",
+ "id": "E60-ER-006",
+ "etiqueta": "ESCAPE ROOM #6",
+ "capitulo": 6,
+ "titulo": "El expreso de medianoche",
+ "siguiente": "¿Te atreves con la siguiente sala?",
+ "anterior": "La mina del silencio",
+ "suscribir_en": "b10",
+ "escenas": {
+  "gancho": "p1",
+  "final": "p4"
+ },
+ "puzles": [
+  {
+   "id": "P1",
+   "titulo": "La maleta sin etiqueta",
+   "respuesta": "Sevilla",
+   "familia": "anagrama_destino"
+  },
+  {
+   "id": "P2",
+   "titulo": "Las nueve taquillas",
+   "respuesta": "8",
+   "familia": "cuadrado_magico_3x3"
+  },
+  {
+   "id": "P3",
+   "titulo": "Los tres interruptores",
+   "respuesta": "el calor de la bombilla: A diez minutos y apagar, B encendida, entrar (es la A)",
+   "familia": "interruptores_calor"
+  },
+  {
+   "id": "P4",
+   "titulo": "El regulador de freno",
+   "respuesta": "45 km/h",
+   "familia": "velocidad_media_armonica"
+  }
+ ],
+ "salas": {
+  "p1": {
+   "titulo": "El furgón de equipajes",
+   "tipo": "maleta",
+   "puzle": {
+    "fichas": "SLAVIEL",
+    "destino": [
+     0,
+     4,
+     6,
+     2,
+     3,
+     1,
+     5
+    ],
+    "destinos": [
+     "AVILÉS",
+     "VILLENA",
+     "SEVILLA",
+     "VALLS"
+    ],
+    "buena": 2
+   },
+   "alias": {
+    "sol": "a05",
+    "fichas": "a02",
+    "trampa": "a07",
+    "abre": "a08"
+   },
+   "camara": {
+    "alto": 1.05,
+    "dist": 2.0,
+    "mira": 0.95,
+    "fov": 50,
+    "x": -0.6
+   },
+   "pizarra": {
+    "desde": "a02",
+    "filas": [
+     {
+      "etiqueta": "FICHAS",
+      "texto": "S · L · A · V · I · E · L"
+     },
+     {
+      "etiqueta": "REGLA",
+      "texto": "todas, sin que sobre ni falte"
+     },
+     {
+      "etiqueta": "DESTINOS",
+      "texto": "Avilés · Villena · Sevilla · Valls",
+      "color": "#ffe2b0"
+     }
+    ],
+    "pregunta": "¿A qué ciudad iba la maleta?"
+   },
+   "sala": {
+    "id": "tren-furgon",
+    "nombre": "El furgón de equipajes",
+    "ancho": 4.4,
+    "fondo": 6.0,
+    "alto": 2.7,
+    "pared": {
+     "patron": "tablas",
+     "color": "#5a3e28",
+     "color2": "#2a1c10"
+    },
+    "suelo": {
+     "patron": "tablones",
+     "color": "#4a3624",
+     "color2": "#20160e"
+    },
+    "techo": "#0e0c0a",
+    "luz": {
+     "tipo": "luna",
+     "color": "#c8d4ff",
+     "intensidad": 1.25
+    },
+    "niebla": "#07070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "caja",
+      "x": -1.7,
+      "z": 1.5,
+      "escala": 0.7,
+      "color": "#4a3020"
+     },
+     {
+      "tipo": "barril",
+      "pared": "E",
+      "x": 1.0,
+      "escala": 0.6,
+      "color": "#3a2818"
+     },
+     {
+      "tipo": "estanteria",
+      "pared": "O",
+      "x": 0.2,
+      "color": "#3a2414"
+     },
+     {
+      "tipo": "ventana",
+      "pared": "E",
+      "x": -0.6
+     }
+    ]
+   }
+  },
+  "p2": {
+   "titulo": "El coche cama",
+   "tipo": "taquillas",
+   "puzle": {
+    "cuadrado": [
+     2,
+     7,
+     6,
+     9,
+     5,
+     1,
+     4,
+     3,
+     8
+    ],
+    "vistas": [
+     0,
+     1
+    ],
+    "objetivo": 8
+   },
+   "alias": {
+    "sol": "b05",
+    "quince": "b06",
+    "fila": "b07",
+    "resto": "b08",
+    "abre": "b09"
+   },
+   "camara": {
+    "alto": 1.0,
+    "dist": 2.4,
+    "mira": 0.95,
+    "fov": 50,
+    "x": -0.6
+   },
+   "pizarra": {
+    "desde": "b02",
+    "filas": [
+     {
+      "etiqueta": "TAQUILLAS",
+      "texto": "1 a 9, sin repetir, 3 × 3"
+     },
+     {
+      "etiqueta": "ARRIBA",
+      "texto": "izquierda 2 · centro 7"
+     },
+     {
+      "etiqueta": "REGLA",
+      "texto": "filas, columnas y diagonales suman igual",
+      "color": "#ffe2b0"
+     }
+    ],
+    "pregunta": "¿Qué número va abajo a la derecha?"
+   },
+   "sala": {
+    "id": "tren-coche-cama",
+    "nombre": "El coche cama",
+    "ancho": 4.4,
+    "fondo": 6.0,
+    "alto": 2.7,
+    "pared": {
+     "patron": "papel",
+     "color": "#5a3a3a",
+     "color2": "#2a1818"
+    },
+    "suelo": {
+     "patron": "damero",
+     "color": "#4a3a30",
+     "color2": "#1a1410"
+    },
+    "techo": "#0e0c0a",
+    "luz": {
+     "tipo": "lampara",
+     "color": "#ffe0b8",
+     "intensidad": 1.15
+    },
+    "niebla": "#07070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "cuadro",
+      "pared": "O",
+      "x": -0.6,
+      "color": "#3a4a3a"
+     },
+     {
+      "tipo": "alfombra",
+      "x": 0,
+      "z": 1.8,
+      "escala": 0.8,
+      "color": "#5a1a1a"
+     },
+     {
+      "tipo": "ventana",
+      "pared": "E",
+      "x": 0.4
+     }
+    ]
+   }
+  },
+  "p3": {
+   "titulo": "El vagón restaurante",
+   "tipo": "interruptores",
+   "puzle": {
+    "correcta": 0
+   },
+   "alias": {
+    "paso1": "c06",
+    "paso1b": "c06b",
+    "paso2": "c07",
+    "entra": "c09",
+    "toca": "c08"
+   },
+   "camara": {
+    "alto": 1.05,
+    "dist": 2.6,
+    "mira": 1.1,
+    "fov": 50,
+    "x": -0.8
+   },
+   "pizarra": {
+    "desde": "c02",
+    "filas": [
+     {
+      "etiqueta": "INTERRUPTORES",
+      "texto": "A · B · C, solo uno es el bueno"
+     },
+     {
+      "etiqueta": "DESPENSA",
+      "texto": "sin rendija: desde fuera no se ve"
+     },
+     {
+      "etiqueta": "PUEDES",
+      "texto": "tocarlos y esperar; entras 1 vez",
+      "color": "#ffe2b0"
+     }
+    ],
+    "pregunta": "¿Cómo sabes cuál es?"
+   },
+   "sala": {
+    "id": "tren-restaurante",
+    "nombre": "El vagón restaurante",
+    "ancho": 4.4,
+    "fondo": 6.0,
+    "alto": 2.7,
+    "pared": {
+     "patron": "azulejo",
+     "color": "#4a5a58",
+     "color2": "#1a2422"
+    },
+    "suelo": {
+     "patron": "losas",
+     "color": "#5a4a3c",
+     "color2": "#241c16"
+    },
+    "techo": "#0e0c0a",
+    "luz": {
+     "tipo": "lampara",
+     "color": "#ffe4c0",
+     "intensidad": 1.15
+    },
+    "niebla": "#07070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "banco",
+      "pared": "O",
+      "x": 0.8,
+      "color": "#4a2a1a"
+     },
+     {
+      "tipo": "reloj",
+      "pared": "N",
+      "x": -1.4
+     },
+     {
+      "tipo": "ventana",
+      "pared": "E",
+      "x": 0.6
+     }
+    ]
+   }
+  },
+  "p4": {
+   "titulo": "La locomotora",
+   "tipo": "regulador",
+   "puzle": {
+    "marcas": [
+     40,
+     45,
+     50,
+     60
+    ],
+    "buena": 45
+   },
+   "alias": {
+    "sol": "d05",
+    "subida": "d06",
+    "bajada": "d07",
+    "trampa": "d03b",
+    "abre": "d08"
+   },
+   "camara": {
+    "alto": 1.05,
+    "dist": 2.6,
+    "mira": 0.95,
+    "fov": 50,
+    "x": -0.5
+   },
+   "pizarra": {
+    "desde": "d02",
+    "filas": [
+     {
+      "etiqueta": "PUERTO",
+      "texto": "sube a 30 km/h, baja a 90"
+     },
+     {
+      "etiqueta": "VÍA",
+      "texto": "la misma, ida y vuelta"
+     },
+     {
+      "etiqueta": "OJO",
+      "texto": "no es la media de las dos",
+      "color": "#ffe2b0"
+     }
+    ],
+    "pregunta": "¿40, 45, 50 o 60?"
+   },
+   "sala": {
+    "id": "tren-locomotora",
+    "nombre": "La locomotora",
+    "ancho": 4.4,
+    "fondo": 6.0,
+    "alto": 2.7,
+    "pared": {
+     "patron": "chapa",
+     "color": "#3a3f46",
+     "color2": "#14171a"
+    },
+    "suelo": {
+     "patron": "rejilla",
+     "color": "#2a2a2c",
+     "color2": "#101012"
+    },
+    "techo": "#0e0c0a",
+    "luz": {
+     "tipo": "chimenea",
+     "color": "#ffb070",
+     "intensidad": 1.1
+    },
+    "niebla": "#07070a",
+    "puzle_en": "suelo",
+    "atrezo": [
+     {
+      "tipo": "tuberia",
+      "pared": "E",
+      "x": 0.0
+     },
+     {
+      "tipo": "tuberia",
+      "pared": "O",
+      "x": 0.6
+     }
+    ]
+   }
+  }
+ },
+ "cuentas": {
+  "p1": [
+   {
+    "linea": "a06",
+    "texto": "S · E · V · I · L · L · A → 7 de 7 ✓",
+    "ok": true
+   },
+   {
+    "linea": "a07",
+    "texto": "AVILÉS: sobra una L ✗",
+    "ok": false
+   },
+   {
+    "linea": "a07",
+    "texto": "VILLENA: falta una N ✗",
+    "ok": false
+   }
+  ],
+  "p2": [
+   {
+    "linea": "b06",
+    "texto": "1 + 2 + … + 9 = 45 → cada fila 15"
+   },
+   {
+    "linea": "b07",
+    "texto": "Arriba: 2 + 7 + 6 = 15 · centro 5"
+   },
+   {
+    "linea": "b08",
+    "texto": "Diagonal: 2 + 5 + 8 = 15 → abajo dcha. = 8 ✓",
+    "ok": true
+   }
+  ],
+  "p3": [
+   {
+    "linea": "c06",
+    "texto": "A encendida 10 min → se calienta"
+   },
+   {
+    "linea": "c07",
+    "texto": "A apagada · B encendida · entras"
+   },
+   {
+    "linea": "c08",
+    "texto": "Luce → B · apagada y caliente → A · fría → C ✓",
+    "ok": true
+   }
+  ],
+  "p4": [
+   {
+    "linea": "d06",
+    "texto": "Subir 90 km a 30 km/h → 3 h"
+   },
+   {
+    "linea": "d07",
+    "texto": "Bajar 90 km a 90 km/h → 1 h"
+   },
+   {
+    "linea": "d07b",
+    "texto": "180 km / 4 h = 45 km/h ✓ (no 60)",
+    "ok": true
+   }
+  ]
+ },
+ "lineas": [
+  {
+   "id": "g01",
+   "bloque": "gancho",
+   "fase": "narra",
+   "texto": "Te despiertas con la cara pegada a la ventanilla. Es el expreso de medianoche, y va lleno de maletas, pero en tu vagón no queda nadie."
+  },
+  {
+   "id": "g02",
+   "bloque": "gancho",
+   "fase": "narra",
+   "texto": "Las puertas están cerradas por fuera. El revisor ha desaparecido. Y el tren no para: al final de la línea hay un puente que lleva años cortado."
+  },
+  {
+   "id": "g03",
+   "bloque": "gancho",
+   "fase": "narra",
+   "texto": "Cuatro vagones hasta la locomotora. Cuatro cerraduras. Tienes hasta el puente. ¿Cuántas abres tú sin mirar la solución?"
+  },
+  {
+   "id": "a01",
+   "bloque": "p1",
+   "fase": "narra",
+   "texto": "El furgón de equipajes. Baúles, sacas de correo y, encima de un baúl, una maleta de piel roja sin etiqueta."
+  },
+  {
+   "id": "a01b",
+   "bloque": "p1",
+   "fase": "narra",
+   "texto": "La puerta al vagón siguiente tiene una rueda con cuatro ciudades. Solo gira una vez: si eliges mal, se bloquea."
+  },
+  {
+   "id": "a02",
+   "bloque": "p1",
+   "fase": "pista",
+   "texto": "Sobre la maleta hay siete fichas de madera, revueltas: ese, ele, a, uve, i, e y otra ele. Debajo, la letra del revisor: el destino de esta maleta abre la puerta."
+  },
+  {
+   "id": "a03",
+   "bloque": "p1",
+   "fase": "pista",
+   "texto": "Y una regla: las fichas forman el destino usando todas, sin que sobre ni falte ninguna."
+  },
+  {
+   "id": "a03b",
+   "bloque": "p1",
+   "fase": "pista",
+   "texto": "En el tablero de destinos hay cuatro ciudades: Avilés, Villena, Sevilla y Valls."
+  },
+  {
+   "id": "a04",
+   "bloque": "p1",
+   "fase": "pregunta",
+   "texto": "¿A qué ciudad iba la maleta? Escríbelo en los comentarios. Veinte segundos."
+  },
+  {
+   "id": "a05",
+   "bloque": "p1",
+   "fase": "solucion",
+   "texto": "A Sevilla."
+  },
+  {
+   "id": "a06",
+   "bloque": "p1",
+   "fase": "solucion",
+   "texto": "Ese, e, uve, i, ele, ele, a: siete fichas, y no sobra ninguna."
+  },
+  {
+   "id": "a07",
+   "bloque": "p1",
+   "fase": "solucion",
+   "texto": "Las otras son trampas. Avilés usa seis fichas y deja una ele suelta. Villena tiene siete letras, pero necesita una ene que no está."
+  },
+  {
+   "id": "a08",
+   "bloque": "p1",
+   "fase": "accion",
+   "texto": "La rueda se detiene en Sevilla y el cerrojo salta. Del forro de la maleta cae un billete de coche cama, plaza ocho."
+  },
+  {
+   "id": "b01",
+   "bloque": "p2",
+   "fase": "narra",
+   "texto": "El coche cama. Un pasillo estrecho, cortinas que se mueven con el traqueteo y, al fondo, un armario de hierro con nueve taquillas, en tres filas de tres."
+  },
+  {
+   "id": "b01b",
+   "bloque": "p2",
+   "fase": "narra",
+   "texto": "Las taquillas están numeradas del uno al nueve, sin repetir ninguno. Pero el óxido ha borrado casi todos los números."
+  },
+  {
+   "id": "b02",
+   "bloque": "p2",
+   "fase": "pista",
+   "texto": "Solo se leen dos, en la fila de arriba: a la izquierda, el dos. En el centro, el siete."
+  },
+  {
+   "id": "b03",
+   "bloque": "p2",
+   "fase": "pista",
+   "texto": "En la puerta del armario, una placa: el revisor las colocó de forma que cada fila, cada columna y las dos diagonales suman lo mismo."
+  },
+  {
+   "id": "b03b",
+   "bloque": "p2",
+   "fase": "pista",
+   "texto": "Tu billete dice plaza ocho. Y la taquilla del ocho es la que guarda la llave. Pero, ¿cuál es?"
+  },
+  {
+   "id": "b04",
+   "bloque": "p2",
+   "fase": "pregunta",
+   "texto": "¿Qué número tiene la taquilla de abajo a la derecha? Veinte segundos."
+  },
+  {
+   "id": "b05",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "El ocho. Es justo la de abajo a la derecha."
+  },
+  {
+   "id": "b06",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "Del uno al nueve suman cuarenta y cinco. Repartido en tres filas iguales, cada fila suma quince."
+  },
+  {
+   "id": "b07",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "Arriba: dos, siete… y seis, para llegar a quince. Y en un cuadrado así, el centro siempre es el número del medio: el cinco."
+  },
+  {
+   "id": "b08",
+   "bloque": "p2",
+   "fase": "solucion",
+   "texto": "Y la diagonal que baja desde el dos: dos, cinco y ocho. Quince. El ocho está abajo a la derecha."
+  },
+  {
+   "id": "b09",
+   "bloque": "p2",
+   "fase": "accion",
+   "texto": "La taquilla del ocho se abre con un chasquido. Dentro, una llave pequeña de latón con una etiqueta: cocina."
+  },
+  {
+   "id": "b10",
+   "bloque": "p2",
+   "fase": "narra",
+   "texto": "Si has llegado hasta aquí sin mirar ninguna solución, suscríbete: cada semana se abre una sala nueva."
+  },
+  {
+   "id": "c01",
+   "bloque": "p3",
+   "fase": "narra",
+   "texto": "El vagón restaurante. Las mesas siguen puestas, con las tazas temblando en los platos. La puerta de la locomotora está detrás de la cocina."
+  },
+  {
+   "id": "c01b",
+   "bloque": "p3",
+   "fase": "narra",
+   "texto": "La llave de latón abre la despensa de la cocina, pero es de un solo uso: la puerta se abre una vez y, al cerrarse, se queda bloqueada."
+  },
+  {
+   "id": "c02",
+   "bloque": "p3",
+   "fase": "pista",
+   "texto": "En el pasillo hay tres interruptores: A, B y C. Solo uno enciende la lámpara de la despensa. Y ese mismo circuito abre el paso a la locomotora."
+  },
+  {
+   "id": "c03",
+   "bloque": "p3",
+   "fase": "pista",
+   "texto": "Desde fuera no se ve nada: la puerta no tiene rendija ni cristal. Puedes tocar los interruptores todo lo que quieras, y esperar el tiempo que haga falta."
+  },
+  {
+   "id": "c03b",
+   "bloque": "p3",
+   "fase": "pista",
+   "texto": "Pero solo entras una vez. Y dentro tienes que saber, sin dudar, cuál de los tres es el bueno."
+  },
+  {
+   "id": "c04",
+   "bloque": "p3",
+   "fase": "pregunta",
+   "texto": "¿Cómo averiguas cuál es, entrando una sola vez? Veinte segundos."
+  },
+  {
+   "id": "c05",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "El truco no es la luz. Es el calor de la bombilla."
+  },
+  {
+   "id": "c06",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Enciende la A y espera diez minutos."
+  },
+  {
+   "id": "c06b",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Después, apaga la A."
+  },
+  {
+   "id": "c07",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Enciende la B, y entra enseguida."
+  },
+  {
+   "id": "c08",
+   "bloque": "p3",
+   "fase": "solucion",
+   "texto": "Si la lámpara luce, es la B. Si está apagada, tócala: si quema, es la A, que estuvo diez minutos encendida. Y si está apagada y fría, es la C."
+  },
+  {
+   "id": "c09",
+   "bloque": "p3",
+   "fase": "accion",
+   "texto": "Abres la despensa. La lámpara está apagada, pero quema al tocarla. Es la A. Vuelves a encenderla y, al fondo del vagón, la puerta de la locomotora se desbloquea."
+  },
+  {
+   "id": "d01",
+   "bloque": "p4",
+   "fase": "narra",
+   "texto": "La cabina de la locomotora. La caldera ruge, nadie lleva los mandos y, a lo lejos, entre la niebla, se ven las luces rojas del puente cortado."
+  },
+  {
+   "id": "d01b",
+   "bloque": "p4",
+   "fase": "narra",
+   "texto": "El freno tiene un regulador con cuatro marcas: cuarenta, cuarenta y cinco, cincuenta y sesenta. Si lo pones mal, las ruedas se bloquean y el tren descarrila."
+  },
+  {
+   "id": "d02",
+   "bloque": "p4",
+   "fase": "pista",
+   "texto": "En el cuaderno del maquinista, la última anotación: el regulador se pone en la velocidad media del tramo del puerto."
+  },
+  {
+   "id": "d03",
+   "bloque": "p4",
+   "fase": "pista",
+   "texto": "Y debajo, el tramo: subimos el puerto a treinta kilómetros por hora, y lo bajamos, por la misma vía, a noventa."
+  },
+  {
+   "id": "d03b",
+   "bloque": "p4",
+   "fase": "pista",
+   "texto": "Una advertencia del maquinista, subrayada dos veces: no es la media de las dos velocidades."
+  },
+  {
+   "id": "d04",
+   "bloque": "p4",
+   "fase": "pregunta",
+   "texto": "¿En qué marca pones el regulador? Veinte segundos."
+  },
+  {
+   "id": "d05",
+   "bloque": "p4",
+   "fase": "solucion",
+   "texto": "En cuarenta y cinco. No en sesenta."
+  },
+  {
+   "id": "d06",
+   "bloque": "p4",
+   "fase": "solucion",
+   "texto": "Imagina que el puerto tiene noventa kilómetros. Subiendo a treinta, tardas tres horas."
+  },
+  {
+   "id": "d07",
+   "bloque": "p4",
+   "fase": "solucion",
+   "texto": "Bajando a noventa, una hora. En total: ciento ochenta kilómetros en cuatro horas."
+  },
+  {
+   "id": "d07b",
+   "bloque": "p4",
+   "fase": "solucion",
+   "texto": "Ciento ochenta entre cuatro: cuarenta y cinco por hora. Y sale lo mismo con cualquier distancia: pasas mucho más tiempo subiendo despacio."
+  },
+  {
+   "id": "d08",
+   "bloque": "p4",
+   "fase": "accion",
+   "texto": "La aguja se fija en el cuarenta y cinco. Las ruedas chirrían, saltan chispas de los raíles y el tren empieza a frenar."
+  },
+  {
+   "id": "z01",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "El expreso se detiene a diez metros del puente. Delante, el vacío y el río. Detrás, la caldera suspira y se apaga."
+  },
+  {
+   "id": "z01b",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "En el asiento del maquinista, junto a su gorra, alguien ha dejado una ficha de latón con un número grabado: siete."
+  },
+  {
+   "id": "z02",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "Sevilla. La taquilla del ocho. El calor de la bombilla. Y cuarenta y cinco. ¿Cuántas puertas abriste sin mirar? Cuéntalo en los comentarios."
+  },
+  {
+   "id": "z03",
+   "bloque": "final",
+   "fase": "narra",
+   "texto": "La próxima sala se abre la semana que viene. Activa la campanita para entrar el primero."
+  }
+ ],
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "version": "v1",
+ "auditoria": "30/11 (Claude): puzles verificados por código con tools/verificar_er006.py → TODO OK (anagrama: solo SEVILLA usa las 7 fichas; cuadrado mágico único con 2 y 7 arriba, abajo-dcha. 8 y centro 5; interruptores: toda solución necesita el calor y el plan de la voz es válido; velocidad media 45 con cualquier distancia, la trampa da 60). Familias y salas nuevas (verificar_puzles_unicos OK; el furgón usa luz de luna para no repetir tablas|tablones|lampara). QA visual en local con duraciones estimadas: portada, gancho, pizarra, cuenta atrás, cuentas y acción de los 4 puzles y pantalla final; corregidos tras la 1.ª hoja: fichas de la maleta tumbadas e ilegibles, el 5 del centro no aparecía con la fila de arriba, el tren de la maqueta quedaba dentro de la ladera y las marcas 40-45-50 del regulador se amontonaban. 1.er render (run 46391071143, QA PASS) descartado en la QA visual: la taquilla 8 se iluminaba antes de la cuenta atrás. Máster entregado: run 46404875070, QA técnica PASS 498,4 s (8:18), −14,5 LUFS, pico −1,1 dBFS; hoja de contactos completa (un fotograma cada 8 s) revisada: sin textos superpuestos, paneles opacos, nada destripa la respuesta antes de la cuenta atrás. Capítulos medidos con las duraciones reales de la voz (insumos del run). Miniatura: portada del vídeo a 0,25 s. Nota: el coche cama (papel|damero|lampara) coincide en firma con la sala del acertijo del 19/11; la regla de salas únicas se aplica a los cortos y esta sala solo la usa el largo.",
+ "nota": "Comentarios leídos el 30/11 (mg.comentarios_para_claude): ninguno nuevo. Analítica 7 días: crecen alcance e impresiones en TikTok (1984 de alcance) y Facebook (2185); YouTube sin analítica por API. Continúa la pista entre salas: ficha de latón con un número (ER #5: seis; ER #6: siete), sin explicar.",
+ "historial": [
+  {
+   "version": "v1",
+   "fecha": "2026-11-30",
+   "cambios": "Producción nueva (Claude, productor automático) con E60LargoSalas: 4 salas 3D del tren y 4 mecanismos nuevos (src/salas/PuzlesTren3D.tsx)."
+  },
+  {
+   "version": "v1",
+   "fecha": "2026-11-30",
+   "cambios": "2.º render de v1 antes de entregar (QA visual del render 46391071143): la taquilla de abajo a la derecha se iluminaba al oír «la taquilla del ocho» antes de la cuenta atrás y destripaba la respuesta; se quita ese resalte."
+  }
+ ],
+ "video_id": "E60ES-ER-006"
+}
