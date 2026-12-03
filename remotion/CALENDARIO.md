@@ -49,8 +49,8 @@ Horas de publicación (Madrid): vídeo largo 17:00 · cortos y avances 18:00.
 | Mié 2 | Escape Room #6 «El expreso de medianoche» (E60LargoSalas, 8:18) + avance «¿A qué ciudad iba la maleta?» | E60ES-ER-006 / E60ES-ER-006-AVANCE | Avance: Entregado v1 (lun 30/11, n.º 39, 86,0 s), pendiente de APROBAR. Largo: Entregado v1 (lun 30/11, n.º 40, 8:18), pendiente de APROBAR. Ambos dentro del plazo de 48 h |
 | Jue 3 | Acertijo «Los seis vasos del tabernero» (sala propia taberna-puerto-01, E60CortoSala + vasos 3D) | E60ES-AC-20261203 | Entregado v1 (mar 1/12, n.º 41, 84,1 s), pendiente de APROBAR. Dentro del plazo de 48 h |
 | Vie 4 | Acertijo «El caracol del invernadero» (sala propia invernadero-botanico-01, E60CortoSala + caracol 3D) | E60ES-AC-20261204 | Entregado v1 (mar 1/12, n.º 42, 86,3 s), pendiente de APROBAR. Dentro del plazo de 48 h |
-| Sáb 5 | Profundidad 600 #3 + avance (solo si el cap. 2 ya salió) | E60ES-S001-E03 / E60ES-S001-E03-AVANCE | Pendiente |
-| Dom 6 | Acertijo | E60ES-AC-20261206 | Pendiente |
+| Sáb 5 | Profundidad 600 #3 + avance (solo si el cap. 2 ya salió) | E60ES-S001-E03 / E60ES-S001-E03-AVANCE | No se produce (3/12): el cap. 2 no ha salido (publicación en ERROR desde el 25/11, máster de 453 MB demasiado grande para n8n) |
+| Dom 6 | Acertijo «La polilla del encuadernador» (sala propia biblioteca-encuadernador-01, E60CortoSala + tomos 3D) | E60ES-AC-20261206 | Entregado v1 (jue 3/12, 100,0 s), pendiente de APROBAR. Dentro del plazo de 48 h |
 
 ## Semana del 07/12/2026
 

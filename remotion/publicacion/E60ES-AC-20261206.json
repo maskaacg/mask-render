@@ -1,0 +1,61 @@
+{
+ "video_id": "E60ES-AC-20261206",
+ "version": "v1",
+ "canal": "ENIGMA_60",
+ "perfil_upload_post": "enigama60",
+ "encargo_master": "E60ES-AC-20261206-v1-20261203-102322",
+ "run_id": 47075536952,
+ "zona": "Europe/Madrid",
+ "sha256": "b61665f64424ba4448c115866ee48caa502f1cfc7fa28736903767c6c50c5413",
+ "historial": [
+  {
+   "version": "v1",
+   "motivo_cambio": "Producción nueva de la semana 30/11 (Claude, productor automático, 3/12)",
+   "corrector": "Claude"
+  }
+ ],
+ "estado_aprobacion": "v1 entregada (3/12), pendiente de APROBAR",
+ "ficha": "fichas/E60-2026-12-06-corto.json",
+ "composicion": "E60CortoSala",
+ "formato": "TikTok / Reels / Shorts 9:16",
+ "plataformas": [
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "pendiente_conectar": [
+  "instagram"
+ ],
+ "portada": "remotion/publicacion/E60ES-AC-20261206_portada.jpg",
+ "youtube": {
+  "categoryId": "24",
+  "privacyStatus": "public",
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true,
+  "defaultLanguage": "es"
+ },
+ "tiktok": {
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "cover_timestamp_ms": 1000
+ },
+ "facebook": {
+  "facebook_media_type": "REELS",
+  "facebook_is_ai_generated": true
+ },
+ "programado": "2026-12-06T18:00:00",
+ "titulo": "Una polilla atraviesa 3 libros: ¿cuántos cm come? 📚",
+ "youtube_title": "Una polilla atraviesa 3 libros: ¿cuántos cm come? 📚 #shorts #acertijos",
+ "youtube_description": "Tres tomos de pie en la estantería, en orden, con el lomo hacia ti. Cada uno tiene 4 cm de páginas y dos tapas de medio centímetro. Una polilla hace un túnel recto desde la primera página del tomo I hasta la última del tomo III. El número del candado del taller son los centímetros del túnel. ¿Cuántos son? 15 segundos y solución explicada. Contenido creado con ayuda de IA. #shorts #acertijos #logica",
+ "tiktok_title": "Tres tomos con el lomo hacia ti: 4 cm de páginas y tapas de 0,5 cm. Una polilla va de la primera página del tomo I a la última del tomo III. ¿Cuántos centímetros come? ¿Has dicho 14? Solución explicada en el vídeo. #acertijos #logica #enigma #retomental",
+ "facebook_title": "¿Cuántos centímetros come la polilla?",
+ "facebook_description": "Tres tomos en orden, lomo hacia ti: 4 cm de páginas y tapas de 0,5 cm. Una polilla va de la primera página del tomo I a la última del III. ¿Cuántos cm come? Solución en el vídeo. ENIGMA 60. Contenido creado con ayuda de IA. #acertijos #logica",
+ "tags": [
+  "acertijos",
+  "polilla",
+  "libros",
+  "lógica",
+  "shorts",
+  "enigma 60"
+ ]
+}

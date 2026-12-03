@@ -231,6 +231,11 @@
    "familia": "avance_con_retroceso",
    "puzle": "El caracol del invernadero",
    "video_id": "E60ES-AC-20261204"
+  },
+  {
+   "video_id": "E60ES-AC-20261206",
+   "puzle": "La polilla del encuadernador",
+   "familia": "orientacion_paginas_estanteria"
   }
  ],
  "pendientes_de_sustituir": [],
@@ -351,6 +356,11 @@
    "firma": "azulejo|damero|luna",
    "sala": "invernadero-botanico-01",
    "video_id": "E60ES-AC-20261204"
+  },
+  {
+   "firma": "tablas|losas|velas",
+   "sala": "biblioteca-encuadernador-01",
+   "video_id": "E60ES-AC-20261206"
   }
  ]
 }
