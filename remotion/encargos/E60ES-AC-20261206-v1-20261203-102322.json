@@ -1,0 +1,7 @@
+{
+ "encargo_id": "E60ES-AC-20261206-v1-20261203-102322",
+ "composicion": "E60CortoSala",
+ "ficha": "fichas/E60-2026-12-06-corto.json",
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "motivo": "v1: «La polilla del encuadernador», acertijo del dom 6/12, sala propia 3D, gancho 0-3 s, solución dentro del corto (productor automático de Claude, 3/12)"
+}
