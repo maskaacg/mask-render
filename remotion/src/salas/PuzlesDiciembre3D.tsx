@@ -6,6 +6,7 @@ import type {Tiempos} from './PuzlesSemana3D';
 // ENIGMA 60 · acertijos del jue 3/12 y vie 4/12/2026 (Claude, productor automático, 1/12/2026).
 // - «Los seis vasos del tabernero» (familia vasos_alternos_un_toque): tools/verificar_vasos_20261203.py
 // - «El caracol del invernadero» (familia avance_con_retroceso): tools/verificar_caracol_20261204.py
+// - «La polilla del encuadernador» (dom 6/12, familia orientacion_paginas_estanteria): tools/verificar_polilla_20261206.py
 // El puzle vive en la sala en 3D (PRODUCCION.md): lo que se ve es lo que se razona, y la animación sigue a la voz
 // (`tm.L`). Paleta única: VINO_COLOR / CARACOL_COLOR los usan la escena y los paneles de la ficha.
 // Geometría procedural de three.js (MIT) y texturas pintadas en canvas: sin recursos de terceros.
@@ -292,7 +293,172 @@ const CaracolTubo: React.FC<P> = ({tm}) => {
 	);
 };
 
+// ---------------------------------------------------------------- DOM 6/12 · La polilla del encuadernador
+// Tres tomos de pie con el lomo hacia el espectador. 1 cm del relato = 0,035 m en escena.
+// Página 1 de cada tomo junto a su portada, que queda a la DERECHA (verificar_polilla_20261206.py).
+export const TOMO_COLOR = ['#8a2b22', '#2f5a3a', '#2b3f6e']; // I granate, II verde, III azul (la voz no nombra colores)
+export const PAGINAS_COLOR = '#efe4c8';
+const CMP = 0.035;
+const T_TAPA = 0.5 * CMP;
+const T_PAG = 4 * CMP;
+const T_ANCHO = T_PAG + 2 * T_TAPA;
+const T_ALTO = 0.4;
+const T_FONDO = 0.3;
+const BASE_Y = 0.03;
+const xTomo = (i: number) => (i - 1) * T_ANCHO; // centro de cada tomo (I, II, III)
+const NUM = ['I', 'II', 'III'];
+
+const Tomo: React.FC<{i: number; corte: number}> = ({i, corte}) => {
+	const x0 = xTomo(i);
+	const col = TOMO_COLOR[i];
+	const yC = BASE_Y + T_ALTO / 2;
+	return (
+		<group>
+			{/* tapas: izquierda (contraportada) y derecha (portada) */}
+			<Caja p={[x0 - T_ANCHO / 2 + T_TAPA / 2, yC, 0]} s={[T_TAPA, T_ALTO, T_FONDO]} c={col} r={0.6} />
+			<Caja p={[x0 + T_ANCHO / 2 - T_TAPA / 2, yC, 0]} s={[T_TAPA, T_ALTO, T_FONDO]} c={col} r={0.6} />
+			{/* bloque de páginas, con rayas de hoja en la cara del corte */}
+			<Caja p={[x0, yC, -0.004]} s={[T_PAG - 0.002, T_ALTO - 0.018, T_FONDO - 0.012]} c={PAGINAS_COLOR} r={0.9} />
+			{Array.from({length: 9}, (_, k) => (
+				<Caja key={k} p={[x0 - T_PAG / 2 + ((k + 1) * T_PAG) / 10, yC, T_FONDO / 2 - 0.009]} s={[0.0012, T_ALTO - 0.03, 0.002]} c="#c9b994" />
+			))}
+			{/* lomo: se vuelve casi transparente en la explicación para ver tapas y páginas (corte) */}
+			<mesh position={[x0, yC, T_FONDO / 2 + 0.005]}>
+				<boxGeometry args={[T_ANCHO, T_ALTO, 0.01]} />
+				<meshStandardMaterial color={col} roughness={0.55} transparent opacity={1 - 0.88 * corte} depthWrite={corte < 0.5} />
+			</mesh>
+			{/* bandas doradas y número del tomo en el lomo */}
+			{corte < 0.98 &&
+				[0.08, T_ALTO - 0.08].map((y) => (
+					<mesh key={y} position={[x0, BASE_Y + y, T_FONDO / 2 + 0.011]}>
+						<planeGeometry args={[T_ANCHO * 0.9, 0.008]} />
+						<meshBasicMaterial color="#d8b04a" transparent opacity={1 - corte} toneMapped={false} />
+					</mesh>
+				))}
+			{/* número siempre visible sobre el tomo (placa encima) */}
+			<Rotulo txt={NUM[i]} pos={[x0, BASE_Y + T_ALTO + 0.045, 0.06]} w={0.1} h={0.06} fondo={col} tinta="#f1e3c2" />
+		</group>
+	);
+};
+
+const Polilla: React.FC<{t: number; ala: number}> = ({t, ala}) => {
+	const aleteo = 0.35 + ala * 0.5 * Math.abs(Math.sin(t * 18));
+	return (
+		<group>
+			<mesh scale={[1.8, 0.7, 0.7]}>
+				<sphereGeometry args={[0.012, 12, 10]} />
+				<meshStandardMaterial color="#6e6252" roughness={0.8} />
+			</mesh>
+			{[-1, 1].map((l) => (
+				<mesh key={l} position={[0, 0.004, l * 0.006]} rotation={[l * aleteo + Math.PI / 2, 0, 0]}>
+					<circleGeometry args={[0.022, 3]} />
+					<meshStandardMaterial color="#a89880" roughness={0.9} side={THREE.DoubleSide} />
+				</mesh>
+			))}
+		</group>
+	);
+};
+
+const PolillaTomos: React.FC<P> = ({tm}) => {
+	const {t, c} = tm;
+	const corte = rampa(t, ini(tm, 'l07') - 0.3, ini(tm, 'l07') + 0.9);
+	const trampa = durante(tm, 'l06');
+	const pag1 = interpolate(t, [ini(tm, 'l07') + 1.2, ini(tm, 'l07') + 1.8, ini(tm, 'l09') - 0.2, ini(tm, 'l09') + 0.3], [0, 1, 1, 0], clamp);
+	const ultima = interpolate(t, [ini(tm, 'l08') + 0.6, ini(tm, 'l08') + 1.2, ini(tm, 'l09') - 0.2, ini(tm, 'l09') + 0.3], [0, 1, 1, 0], clamp);
+	const a9 = ini(tm, 'l09');
+	const b9 = Math.max(a9 + 3, fin(tm, 'l09'));
+	const avanza = rampa(t, a9 + 0.4, a9 + 0.55 * (b9 - a9));
+	const medidas = rampa(t, a9 + 0.5 * (b9 - a9), a9 + 0.62 * (b9 - a9));
+	const ok = rampa(t, ini(tm, 'l10') + 0.2, ini(tm, 'l10') + 0.8);
+	const candado = rampa(t, ini(tm, 'l10') + 0.3, ini(tm, 'l10') + 1.4);
+	const resalteCandado = durante(tm, 'l04');
+	const xA = xTomo(0) + T_ANCHO / 2 - T_TAPA; // primera página del tomo I (junto a su portada, a la derecha)
+	const xB = xTomo(2) - T_ANCHO / 2 + T_TAPA; // última página del tomo III (junto a su contraportada, a la izquierda)
+	const yT = BASE_Y + T_ALTO * 0.5;
+	const zT = T_FONDO / 2 + 0.02;
+	const xP = xA + (xB - xA) * avanza;
+	const verPolilla = t >= ini(tm, 'l03') - 0.2;
+	const enTunel = t >= a9 + 0.4;
+	const polX = enTunel ? xP : xTomo(0) - 0.03 + 0.004 * Math.sin(t * 1.3);
+	const polY = enTunel ? yT : BASE_Y + T_ALTO * 0.78 + 0.004 * Math.sin(t * 2.1);
+	const colTunel = ok > 0.5 ? RESUELTO : '#fff1d0';
+	const G = -0.12; // desplazamiento de los tomos a la izquierda para dejar sitio al candado
+	return (
+		<group position={[c[0], c[1], c[2] - 0.4]}>
+			<group position={[G, 0, 0]}>
+				{/* tabla de la estantería y sujetalibros */}
+				<Caja p={[0, BASE_Y / 2, 0]} s={[3 * T_ANCHO + 0.12, BASE_Y, T_FONDO + 0.06]} c="#5a3a22" r={0.7} />
+				{[-1, 1].map((l) => (
+					<Caja key={l} p={[l * (1.5 * T_ANCHO + 0.03), BASE_Y + 0.11, 0]} s={[0.012, 0.22, 0.2]} c="#2a2622" m={0.7} r={0.4} />
+				))}
+				{[0, 1, 2].map((i) => (
+					<Tomo key={i} i={i} corte={corte} />
+				))}
+				{/* la trampa: «casi todo», de punta a punta (solo mientras suena l06) */}
+				{trampa > 0.01 && (
+					<group>
+						<mesh position={[0, yT, zT]}>
+							<boxGeometry args={[3 * T_ANCHO, 0.012, 0.006]} />
+							<meshBasicMaterial color="#e0605a" transparent opacity={trampa} toneMapped={false} />
+						</mesh>
+						<Rotulo txt="¿14 o 15 cm?" pos={[0, BASE_Y + T_ALTO + 0.14, 0.06]} w={0.3} h={0.07} fondo="#121212" tinta="#e0605a" />
+					</group>
+				)}
+				{/* marcas de la página 1 (tomo I) y de la última (tomo III) */}
+				{pag1 > 0.01 && (
+					<group>
+						<mesh position={[xA, yT, zT - 0.004]}>
+							<boxGeometry args={[0.01, T_ALTO - 0.04, 0.004]} />
+							<meshBasicMaterial color="#fff1d0" transparent opacity={pag1} toneMapped={false} />
+						</mesh>
+						<Rotulo txt="PÁG. 1" pos={[xA - 0.02, BASE_Y + T_ALTO + 0.13, 0.06]} w={0.16} h={0.06} fondo="#fff1d0" tinta="#1d150b" />
+					</group>
+				)}
+				{ultima > 0.01 && (
+					<group>
+						<mesh position={[xB, yT, zT - 0.004]}>
+							<boxGeometry args={[0.01, T_ALTO - 0.04, 0.004]} />
+							<meshBasicMaterial color="#fff1d0" transparent opacity={ultima} toneMapped={false} />
+						</mesh>
+						<Rotulo txt="ÚLTIMA" pos={[xB + 0.02, BASE_Y + T_ALTO + 0.13, 0.06]} w={0.16} h={0.06} fondo="#fff1d0" tinta="#1d150b" />
+					</group>
+				)}
+				{/* túnel de la polilla: crece de la página 1 del I a la última del III */}
+				{enTunel && (
+					<mesh position={[(xA + xP) / 2, yT, zT]}>
+						<boxGeometry args={[Math.max(0.001, xP - xA), 0.014, 0.006]} />
+						<meshBasicMaterial color={colTunel} toneMapped={false} />
+					</mesh>
+				)}
+				{/* medidas del túnel: 0,5 + 5 + 0,5 */}
+				{medidas > 0.01 && (
+					<group>
+						<Rotulo txt="0,5" pos={[xA - 0.005, BASE_Y + T_ALTO + 0.13, 0.06]} w={0.08} h={0.055} fondo="#121212" tinta={colTunel} />
+						<Rotulo txt="5 cm" pos={[xTomo(1), BASE_Y + T_ALTO + 0.13, 0.06]} w={0.12} h={0.055} fondo="#121212" tinta={colTunel} />
+						<Rotulo txt="0,5" pos={[xB + 0.005, BASE_Y + T_ALTO + 0.13, 0.06]} w={0.08} h={0.055} fondo="#121212" tinta={colTunel} />
+					</group>
+				)}
+				{verPolilla && (
+					<group position={[polX, polY, zT + 0.02]} scale={2.6}>
+						<Polilla t={t} ala={enTunel ? 0.2 : 1} />
+					</group>
+				)}
+			</group>
+			{/* candado de un número, a la derecha */}
+			<group position={[0.27, 0.02, 0.1]}>
+				<Caja p={[0, 0.11, 0]} s={[0.17, 0.2, 0.07]} c="#b08a46" m={0.75} r={0.35} e="#ffd27a" ei={0.3 * resalteCandado} />
+				<mesh position={[0, 0.21 + 0.06 * candado, 0]}>
+					<torusGeometry args={[0.055, 0.012, 10, 24, Math.PI]} />
+					<meshStandardMaterial color="#c9c2b0" metalness={0.85} roughness={0.25} />
+				</mesh>
+				<Rotulo txt={candado > 0.5 ? '6' : '?'} pos={[0, 0.11, 0.036]} w={0.09} h={0.09} fondo="#121212" tinta={candado > 0.5 ? RESUELTO : '#ffd27a'} />
+			</group>
+		</group>
+	);
+};
+
 export const PUZLES_DICIEMBRE: Record<string, {C: React.FC<P>; sombras?: boolean}> = {
 	vasos: {C: Vasos},
 	caracol: {C: CaracolTubo},
+	polilla: {C: PolillaTomos},
 };

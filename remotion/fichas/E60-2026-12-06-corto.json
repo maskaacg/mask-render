@@ -1,0 +1,213 @@
+{
+ "id": "E60-2026-12-06-corto",
+ "marca": "ENIGMA_60",
+ "idioma": "es",
+ "formato": "corto",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "titulo": "La polilla del encuadernador",
+ "numero": 14,
+ "escena": "sala_propia",
+ "modo": "puzle",
+ "pensar_s": 15,
+ "tinte": "#8a5a2a",
+ "gancho": true,
+ "gancho_texto": "¿Cuántos centímetros ha comido?",
+ "puzle": {
+  "tipo": "polilla",
+  "mecanica": "LOGICA",
+  "familia": "orientacion_paginas_estanteria",
+  "respuesta": "6 cm: con el lomo hacia ti, la primera página del tomo I está a su derecha y la última del tomo III a su izquierda, así que la polilla solo cruza la tapa del I (0,5), el tomo II entero (5) y la tapa del III (0,5)",
+  "verificacion": "tools/verificar_polilla_20261206.py",
+  "cuentas": [
+   {
+    "linea": "l06",
+    "texto": "¿14 o 15 cm? ✗",
+    "ok": false
+   },
+   {
+    "linea": "l07",
+    "texto": "Tomo I: la página 1, a la DERECHA",
+    "ok": null
+   },
+   {
+    "linea": "l08",
+    "texto": "Tomo III: la última, a la IZQUIERDA",
+    "ok": null
+   },
+   {
+    "linea": "l09",
+    "texto": "0,5 + 5 + 0,5 = 6 cm",
+    "ok": null
+   },
+   {
+    "linea": "l10",
+    "texto": "Candado: 6 ✓",
+    "ok": true
+   }
+  ]
+ },
+ "solucion_reserva": null,
+ "lineas": [
+  {
+   "id": "l01",
+   "fase": "intro",
+   "texto": "Taller del encuadernador, de madrugada. La puerta tiene un candado de un solo número, y en la estantería esperan tres tomos de una enciclopedia, en orden: uno, dos y tres."
+  },
+  {
+   "id": "l02",
+   "fase": "intro",
+   "texto": "Cada tomo tiene cuatro centímetros de páginas y dos tapas de medio centímetro. Están de pie, con el lomo mirando hacia ti, como en cualquier biblioteca."
+  },
+  {
+   "id": "l03",
+   "fase": "enunciado",
+   "texto": "Una polilla ha hecho un túnel en línea recta, desde la primera página del tomo uno hasta la última página del tomo tres."
+  },
+  {
+   "id": "l04",
+   "fase": "enunciado",
+   "texto": "El número del candado son los centímetros que mide ese túnel."
+  },
+  {
+   "id": "l05",
+   "fase": "enunciado",
+   "texto": "¿Cuántos centímetros ha comido la polilla?"
+  },
+  {
+   "id": "l06",
+   "fase": "solucion",
+   "texto": "La trampa es contar casi todo: catorce centímetros, o quince si sumas los tres tomos enteros."
+  },
+  {
+   "id": "l07",
+   "fase": "solucion",
+   "texto": "Mira el tomo uno. Con el lomo hacia ti, su portada queda a la derecha, pegada al tomo dos. Su primera página está ahí, no a la izquierda."
+  },
+  {
+   "id": "l08",
+   "fase": "solucion",
+   "texto": "En el tomo tres pasa al revés: su última página está a la izquierda, tocando también el tomo dos."
+  },
+  {
+   "id": "l09",
+   "fase": "solucion",
+   "texto": "Así que la polilla solo cruza la tapa del uno, el tomo dos entero y la tapa del tres. Medio, más cinco, más medio: seis centímetros."
+  },
+  {
+   "id": "l10",
+   "fase": "solucion",
+   "texto": "Gira la rueda del candado al seis, y la puerta del taller se abre."
+  },
+  {
+   "id": "l11",
+   "fase": "cta",
+   "texto": "¿Te salieron catorce? Cuéntalo en los comentarios: no eres el único."
+  },
+  {
+   "id": "l12",
+   "fase": "cta",
+   "texto": "Mañana, otra habitación cerrada te espera."
+  }
+ ],
+ "pizarra": {
+  "desde": "l03",
+  "filas": [
+   {
+    "etiqueta": "TOMOS",
+    "texto": "I · II · III, lomo hacia ti"
+   },
+   {
+    "etiqueta": "PÁGINAS",
+    "texto": "4 cm por tomo",
+    "color": "#efe4c8"
+   },
+   {
+    "etiqueta": "TAPAS",
+    "texto": "0,5 cm cada una"
+   },
+   {
+    "etiqueta": "TÚNEL",
+    "texto": "1.ª página del I → última del III"
+   }
+  ],
+  "pregunta": "¿Cuántos centímetros ha comido?"
+ },
+ "camara": {
+  "alto": 0.45,
+  "dist": 1.7,
+  "mira": 0.3,
+  "fov": 50
+ },
+ "fin_solucion": "l10",
+ "cta_texto": "ENIGMA 60 · una habitación nueva cada día",
+ "estado": "BORRADOR_PENDIENTE_APROBACION",
+ "aviso_ia": "Contenido creado con ayuda de IA",
+ "auditoria": "3/12 (Claude): solución única comprobada por código con tools/verificar_polilla_20261206.py (TODO OK: la orientación del libro se deduce girándolo, única rotación con el lomo hacia el espectador → portada a la DERECHA; túnel 0,5 + 5 + 0,5 = 6 cm en fracciones exactas; las respuestas ingenuas, 14 y 15, son distintas y son la trampa de l06; con el lomo hacia la pared saldría 14, por eso el enunciado dice «lomo hacia ti»). Familia orientacion_paginas_estanteria y sala biblioteca-encuadernador-01 (tablas|losas|velas) sin repetir (verificar_puzles_unicos OK). QA visual en local con duraciones estimadas (fotogramas 1, 28, 30, 45, 60, 66, 70, 72, 75, 80, 88, 93, 99, 106, 109 s): colores de los tomos (TOMO_COLOR) y de las páginas (PAGINAS_COLOR) iguales en escena y pizarra; la voz no nombra colores; un solo panel a la vez arriba, opaco; subtítulos en su franja; tomos, polilla, túnel y candado en cuadro. Corregido tras las tandas: lomos lavados por un resalte en l01 (quitado: la luz no tiñe), polilla pequeña (×2,6) y tapada por el panel o fuera de cuadro (ahora posada en el lomo del tomo I), candado cortado a la derecha al final (movido a x 0,27).",
+ "motor_voz": "chatterbox",
+ "version": "v1",
+ "historial": [
+  {
+   "version": "v1",
+   "fecha": "2026-12-03",
+   "cambios": "Producción nueva (Claude, productor automático): estantería 3D con los tres tomos de pie (lomo hacia el espectador), corte que deja ver tapas y páginas, túnel de la polilla y candado que gira al 6. Sin comentarios nuevos de la comunidad (mg.comentarios_para_claude vacío el 3/12)."
+  }
+ ],
+ "duracion_objetivo_s": 100,
+ "sala": {
+  "id": "biblioteca-encuadernador-01",
+  "nombre": "El taller del encuadernador",
+  "ancho": 5.0,
+  "fondo": 5.4,
+  "alto": 3.0,
+  "pared": {
+   "patron": "tablas",
+   "color": "#6a4a30",
+   "color2": "#3a281a"
+  },
+  "suelo": {
+   "patron": "losas",
+   "color": "#6e665a",
+   "color2": "#2e2a24"
+  },
+  "techo": "#120e0a",
+  "luz": {
+   "tipo": "velas",
+   "color": "#ffc98a",
+   "intensidad": 1.2
+  },
+  "niebla": "#0a0806",
+  "puzle_en": "mesa",
+  "mesa": {
+   "color": "#3e2a18"
+  },
+  "atrezo": [
+   {
+    "tipo": "estanteria",
+    "pared": "N",
+    "x": -1.3
+   },
+   {
+    "tipo": "estanteria",
+    "pared": "N",
+    "x": 1.3
+   },
+   {
+    "tipo": "cuadro",
+    "pared": "O",
+    "x": 0.2
+   },
+   {
+    "tipo": "caja",
+    "pared": "E",
+    "x": 0.6
+   },
+   {
+    "tipo": "alfombra",
+    "pared": "S",
+    "x": 0
+   }
+  ]
+ }
+}
