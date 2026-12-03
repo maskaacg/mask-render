@@ -1,0 +1,19 @@
+name: Las grietas - piloto manual
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python -m pip install Pillow==11.3.0
+      - run: python films/las_grietas/pilot.py --seconds 18
+      - uses: actions/upload-artifact@v4
+        with:
+          name: las-grietas-piloto
+          path: out/las_grietas_piloto.mp4
+          retention-days: 7
